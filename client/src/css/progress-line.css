@@ -1,0 +1,27 @@
+/* The silk line: the reward knots sit at their real position on a 0-60 scale, so the gaps between rewards read honestly. */
+.progress-line { @apply flex flex-col gap-3; }
+.progress-line__count { @apply font-display text-xl text-foam; }
+.progress-line__count strong { @apply font-sans text-5xl font-bold text-silk; }
+
+.progress-line__track { @apply relative h-0.5 bg-kelp mt-2 mr-2; }
+.progress-line__fill { @apply absolute inset-y-0 left-0 bg-silk; height: 3px; top: -0.5px; transition: width 300ms ease-out; }
+.progress-line__knot { @apply absolute top-1/2 size-3.5 -translate-x-1/2 -translate-y-1/2 rotate-45 border-2 border-kelp bg-abyss; }
+.progress-line__knot.-reached { @apply border-silk bg-hornet; }
+
+/* Labels are positioned on the same scale as the knots; the last one is right-aligned so it doesn't run off the edge. */
+.progress-line__rewards { @apply relative h-11 text-sm; }
+.progress-line__reward { @apply absolute top-0 flex flex-col -translate-x-1/2 text-center text-foam whitespace-nowrap; }
+.progress-line__reward:last-child { @apply -translate-x-full text-right; }
+.progress-line__reward.-reached { @apply text-silk; }
+.progress-line__reward-count { @apply font-bold leading-tight; }
+
+.progress-line__next { @apply text-foam; }
+
+@media (max-width: 640px) {
+  .progress-line__reward-name { @apply hidden; }
+  .progress-line__rewards { @apply h-6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-line__fill { transition: none; }
+}

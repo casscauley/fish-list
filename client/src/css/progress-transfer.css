@@ -1,0 +1,5 @@
+.progress-transfer { @apply rounded-md border border-kelp; }
+.progress-transfer__summary { @apply cursor-pointer px-3 py-2 font-display text-lg; }
+.progress-transfer__body { @apply flex flex-col gap-3 px-3 pb-3 text-foam max-w-[70ch]; }
+.progress-transfer__row { @apply flex gap-2; }
+.progress-transfer__message { @apply text-silk; }

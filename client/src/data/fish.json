@@ -1,0 +1,431 @@
+[
+ {
+  "id": "spindlefin",
+  "name": "Spindlefin",
+  "region": "The Pillars",
+  "spot": "The Pillars, and the shore of the Twin Isles",
+  "lure": "linecaster"
+ },
+ {
+  "id": "slig",
+  "name": "Slig",
+  "region": "Pharloom Bay",
+  "spot": "In the water next to the submarine",
+  "lure": "linecaster"
+ },
+ {
+  "id": "squibble",
+  "name": "Squibble",
+  "region": "Saltbreak Manor",
+  "spot": "Saltbreak Manor, and the shore of Scourer's Fort",
+  "lure": "linecaster"
+ },
+ {
+  "id": "flinnlin",
+  "name": "Flinnlin",
+  "region": "Saltbreak Manor",
+  "spot": "Saltbreak Manor, or the open sea from the boat",
+  "lure": "linecaster"
+ },
+ {
+  "id": "sea-criggle",
+  "name": "Sea Criggle",
+  "region": "Pharloom Bay",
+  "spot": "Pharloom Bay's waterfront, and Clambite Cove",
+  "lure": "linecaster"
+ },
+ {
+  "id": "salt-urchin",
+  "name": "Salt Urchin",
+  "region": "Clambite Cove",
+  "spot": "In the water outside the Salty Shell",
+  "lure": "linecaster"
+ },
+ {
+  "id": "cuegong",
+  "name": "Cuegong",
+  "region": "Saltbreak Manor",
+  "spot": "Saltbreak Manor, and The Pillars",
+  "lure": "linecaster"
+ },
+ {
+  "id": "shell-hermit",
+  "name": "Shell Hermit",
+  "region": "Sharpshoal Reef",
+  "spot": "Only from the middle section",
+  "lure": "linecaster"
+ },
+ {
+  "id": "pod-hermit",
+  "name": "Pod Hermit",
+  "region": "Sharpshoal Reef",
+  "spot": "Only from the middle section",
+  "lure": "linecaster"
+ },
+ {
+  "id": "cone-hermit",
+  "name": "Cone Hermit",
+  "region": "Sharpshoal Reef",
+  "spot": "Only from the middle section",
+  "lure": "linecaster"
+ },
+ {
+  "id": "red-grendis",
+  "name": "Red Grendis",
+  "region": "Clambite Cove",
+  "spot": "Clambite Cove, and The Pillars",
+  "lure": "linecaster"
+ },
+ {
+  "id": "plasmified-squibble",
+  "name": "Plasmified Squibble",
+  "region": "Gamorga",
+  "spot": "Any of its water",
+  "lure": "lifeblood"
+ },
+ {
+  "id": "watertokk",
+  "name": "Watertokk",
+  "region": "Gamorga",
+  "spot": "Any of its water",
+  "lure": "lifeblood"
+ },
+ {
+  "id": "plasmella",
+  "name": "Plasmella",
+  "region": "Gamorga",
+  "spot": "Any of its water",
+  "lure": "lifeblood"
+ },
+ {
+  "id": "sorsha",
+  "name": "Sorsha",
+  "region": "Drowned Depths",
+  "spot": "The upper pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "lydra",
+  "name": "Lydra",
+  "region": "Drowned Depths",
+  "spot": "The upper pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "laoma",
+  "name": "Laoma",
+  "region": "Drowned Depths",
+  "spot": "The upper pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "sea-gel",
+  "name": "Sea Gel",
+  "region": "Drowned Depths",
+  "spot": "The upper pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "plasmified-gel",
+  "name": "Plasmified Gel",
+  "region": "Drowned Depths",
+  "spot": "Any of its water",
+  "lure": "lifeblood"
+ },
+ {
+  "id": "plasmamor",
+  "name": "Plasmamor",
+  "region": "Drowned Depths",
+  "spot": "Any of its water",
+  "lure": "lifeblood"
+ },
+ {
+  "id": "grand-sea-gel",
+  "name": "Grand Sea Gel",
+  "region": "Drowned Depths",
+  "spot": "The deepest pool",
+  "lure": "linecaster"
+ },
+ {
+  "id": "ladys-veil",
+  "name": "Lady's Veil",
+  "region": "Drowned Depths",
+  "spot": "The deepest pool",
+  "lure": "linecaster"
+ },
+ {
+  "id": "mosspuggle",
+  "name": "Mosspuggle",
+  "region": "Moss Grotto",
+  "spot": "Moss Grotto",
+  "lure": "linecaster",
+  "note": "One guide also lists the Wormways."
+ },
+ {
+  "id": "pendralin",
+  "name": "Pendralin",
+  "region": "Moss Grotto",
+  "spot": "Moss Grotto",
+  "lure": "linecaster",
+  "note": "One guide also lists Weavenest Atla."
+ },
+ {
+  "id": "chask",
+  "name": "Chask",
+  "region": "The Marrow",
+  "spot": "The lava pools",
+  "lure": "lava",
+  "note": "One guide lists Moss Grotto instead."
+ },
+ {
+  "id": "marrowmunda",
+  "name": "Marrowmunda",
+  "region": "The Marrow",
+  "spot": "The lava pools at the bottom",
+  "lure": "lava"
+ },
+ {
+  "id": "borne",
+  "name": "Borne",
+  "region": "The Marrow",
+  "spot": "The lava pools at the bottom",
+  "lure": "lava"
+ },
+ {
+  "id": "chuttle",
+  "name": "Chuttle",
+  "region": "The Marrow",
+  "spot": "The Marrow's lava pools, and Deep Docks",
+  "lure": "lava"
+ },
+ {
+  "id": "gem-chuttle",
+  "name": "Gem Chuttle",
+  "region": "Deep Docks",
+  "spot": "Beyond the simple gate",
+  "lure": "lava"
+ },
+ {
+  "id": "lavaslig",
+  "name": "Lavaslig",
+  "region": "Deep Docks",
+  "spot": "The lava pools",
+  "lure": "lava"
+ },
+ {
+  "id": "skurklin",
+  "name": "Skurklin",
+  "region": "Far Fields",
+  "spot": "The lava pools",
+  "lure": "lava"
+ },
+ {
+  "id": "salornia",
+  "name": "Salornia",
+  "region": "Far Fields",
+  "spot": "The cave where you race Sprintmaster Swift",
+  "lure": "linecaster"
+ },
+ {
+  "id": "greyleaf",
+  "name": "Greyleaf",
+  "region": "Greymoor",
+  "spot": "The pool near the Bellway",
+  "lure": "linecaster"
+ },
+ {
+  "id": "raggle",
+  "name": "Raggle",
+  "region": "Greymoor",
+  "spot": "The pool near the Bellway",
+  "lure": "linecaster"
+ },
+ {
+  "id": "squarb",
+  "name": "Squarb",
+  "region": "Greymoor",
+  "spot": "Only at the crow lake, not the Bellway pool",
+  "lure": "linecaster"
+ },
+ {
+  "id": "ooglig",
+  "name": "Ooglig",
+  "region": "Wisp Thicket",
+  "spot": "Only in the left pool",
+  "lure": "linecaster"
+ },
+ {
+  "id": "pondpollo",
+  "name": "Pondpollo",
+  "region": "Shellwood",
+  "spot": "Any of its water",
+  "lure": "linecaster"
+ },
+ {
+  "id": "splinterswim",
+  "name": "Splinterswim",
+  "region": "Shellwood",
+  "spot": "Any of its water",
+  "lure": "linecaster"
+ },
+ {
+  "id": "mandara",
+  "name": "Mandara",
+  "region": "Shellwood",
+  "spot": "Any of its water",
+  "lure": "linecaster"
+ },
+ {
+  "id": "servitor-lis",
+  "name": "Servitor Lis",
+  "region": "Weavenest Atla",
+  "spot": "The pools by the Weaver shrine",
+  "lure": "linecaster"
+ },
+ {
+  "id": "gildspindle",
+  "name": "Gildspindle",
+  "region": "High Halls",
+  "spot": "The waters of the upper tower",
+  "lure": "linecaster"
+ },
+ {
+  "id": "engel",
+  "name": "Engel",
+  "region": "High Halls",
+  "spot": "The waters of the upper tower",
+  "lure": "linecaster"
+ },
+ {
+  "id": "smelg",
+  "name": "Smelg",
+  "region": "The Underworks",
+  "spot": "In the Cauldron",
+  "lure": "lava"
+ },
+ {
+  "id": "shardfin",
+  "name": "Shardfin",
+  "region": "The Underworks",
+  "spot": "Far Fields' lava or the Underworks Cauldron",
+  "lure": "lava",
+  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+ },
+ {
+  "id": "crust-urchin",
+  "name": "Crust Urchin",
+  "region": "The Slab",
+  "spot": "The Slab",
+  "lure": "linecaster"
+ },
+ {
+  "id": "okara-kara",
+  "name": "Okara-kara",
+  "region": "Mount Fay",
+  "spot": "The pools up top",
+  "lure": "linecaster"
+ },
+ {
+  "id": "mneminite",
+  "name": "Mneminite",
+  "region": "Mount Fay",
+  "spot": "The pools up top",
+  "lure": "linecaster"
+ },
+ {
+  "id": "mnemonodite",
+  "name": "Mnemonodite",
+  "region": "Mount Fay",
+  "spot": "The pools up top",
+  "lure": "linecaster"
+ },
+ {
+  "id": "scutter",
+  "name": "Scutter",
+  "region": "Sinner's Road",
+  "spot": "The lower pools, and Wisp Thicket",
+  "lure": "linecaster"
+ },
+ {
+  "id": "mucklip",
+  "name": "Mucklip",
+  "region": "Sinner's Road",
+  "spot": "The lower pools",
+  "lure": "linecaster",
+  "note": "One guide lists Bilewater instead."
+ },
+ {
+  "id": "squittle",
+  "name": "Squittle",
+  "region": "Bilewater",
+  "spot": "The lower pools with maggots in them",
+  "lure": "linecaster"
+ },
+ {
+  "id": "morg",
+  "name": "Morg",
+  "region": "Bilewater",
+  "spot": "The lower pools, and Sinner's Road",
+  "lure": "linecaster"
+ },
+ {
+  "id": "scradlug",
+  "name": "Scradlug",
+  "region": "Bilewater",
+  "spot": "Only below the platforms the Slibberlugs jump from",
+  "lure": "linecaster"
+ },
+ {
+  "id": "golsac",
+  "name": "Golsac",
+  "region": "Bilewater",
+  "spot": "In the water outside the Exhaust Organ",
+  "lure": "linecaster"
+ },
+ {
+  "id": "spit-squittle",
+  "name": "Spit Squittle",
+  "region": "Putrified Ducts",
+  "spot": "Only in the lower pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "gorrag",
+  "name": "Gorrag",
+  "region": "Putrified Ducts",
+  "spot": "Only in the lower pools",
+  "lure": "linecaster"
+ },
+ {
+  "id": "whitewing",
+  "name": "Whitewing",
+  "region": "Pale Lake",
+  "spot": "Pale Lake; also caught in Sprintmaster Swift's cave",
+  "lure": "linecaster",
+  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+ },
+ {
+  "id": "fleur",
+  "name": "Fleur",
+  "region": "Pale Lake",
+  "spot": "Pale Lake (one guide calls the spot Fleatopia)",
+  "lure": "linecaster",
+  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+ },
+ {
+  "id": "floonid",
+  "name": "Floonid",
+  "region": "Pale Lake",
+  "spot": "Pale Lake (one guide calls the spot Fleatopia)",
+  "lure": "linecaster",
+  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+ },
+ {
+  "id": "greenleaf",
+  "name": "Greenleaf",
+  "region": "Verdania",
+  "spot": "Verdania, or the green part of the Memorium",
+  "lure": "linecaster",
+  "note": "Guides disagree: Verdania or the Memorium."
+ }
+]
