@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@fontsource/alegreya-sans": "^5.3.1",
-    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/im-fell-english": "^5.3.1",
     "vue": "^3.5.47"
   },
   "devDependencies": {
