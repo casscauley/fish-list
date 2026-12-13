@@ -91,6 +91,7 @@ const markerStyle = (m) => { const [x, y] = toScreen(m.spot.x, m.spot.y); return
 const zoomToRoom = (room) => showBox(scenes[room].box, { zoom: 4, pad: 120 })
 
 // What a click does in the current mode (shared by the board and the map icons)
+// Only selecting moves the map; marking a fish caught (in either mode) leaves the view where it is
 const act = (f) => {
   if (mode.value === 'complete') {
     selectedId.value = f.id
@@ -99,6 +100,8 @@ const act = (f) => {
     toggle(f.id)
   } else {
     selectedId.value = f.id
+    const box = boxOf(f)
+    if (box) showBox(box)
   }
 }
 const actionHint = (f) => {
@@ -108,15 +111,11 @@ const actionHint = (f) => {
 }
 
 // Selecting a fish brings its spots into view (only if some are off-screen)
-const boxOf = (f) => {
+function boxOf(f) {
   const pts = spots.filter((s) => s.fish[f.id])
   if (!pts.length) return null
   return [Math.min(...pts.map((s) => s.x - s.w / 2)), Math.min(...pts.map((s) => s.y - 40)), Math.max(...pts.map((s) => s.x + s.w / 2)), Math.max(...pts.map((s) => s.y + 10))]
 }
-watch(selected, (f) => {
-  const box = f && boxOf(f)
-  if (box) showBox(box)
-})
 
 // Rooms for the popper, best odds first, with the game's zone names; rooms off the map say so
 const roomList = (f) => Object.entries(f.rooms ?? {}).map(([room, chance]) => ({ room, chance, zone: scenes[room]?.zone, onMap: !!scenes[room]?.box }))
