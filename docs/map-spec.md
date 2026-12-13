@@ -2,7 +2,7 @@
 
 Written 2026-12-13. Read `CLAUDE.md` and `docs/HANDOFF.md` first. This plans the next three pieces of work. **Mobile is out of scope:** the current board page stays as the narrow-screen layout until a later mobile pass.
 
-The model for the new UI is the Hollow Knight progression map in `~/projects/unrest-game-ui` (`demo/src/MapView.vue`, `demo/src/usePanZoom.js`, `demo/src/demo.css`, `docs/hollow-knight-map.md`). Whitewing must still build from a clean clone, so code and data are **copied** from there and never imported.
+The model for the new UI is the Hollow Knight progression map in `~/projects/unrest-game-ui` (`demo/src/MapView.vue`, `demo/src/usePanZoom.js`, `demo/src/demo.css`, `docs/hollow-knight-map.md`). Fish List must still build from a clean clone, so code and data are **copied** from there and never imported.
 
 ## Phases
 
@@ -45,7 +45,7 @@ This is `docs/backlog/fish-rooms.md`. **The scan is done** (commit `1978b9e`): `
 
 The HK map took a full pass of its own. Expect the same here, and reuse what HK taught (`unrest-game-ui/docs/hollow-knight-map.md`, "Gotchas").
 
-**Where the code lives (decided 2026-12-13): unrest-game-ui.** Write `tools/silksong/map_render.py` there, next to HK's `map_render.py`, because the Silksong progression map needs the same output. Whitewing gets the output files through a small copy script (`tools/sync-map.sh`) and never depends on unrest-game-ui at build time. Follow that repo's rules (its `CLAUDE.md`: no em/en dashes, a changelog entry per change, sprites under `demo/public/games/silksong/`).
+**Where the code lives (decided 2026-12-13): unrest-game-ui.** Write `tools/silksong/map_render.py` there, next to HK's `map_render.py`, because the Silksong progression map needs the same output. Fish List gets the output files through a small copy script (`tools/sync-map.sh`) and never depends on unrest-game-ui at build time. Follow that repo's rules (its `CLAUDE.md`: no em/en dashes, a changelog entry per change, sprites under `demo/public/games/silksong/`).
 
 **Asset rule change.** `CLAUDE.md` currently says only cropped fish icons go in `client/public/`. Room images are game art, so that rule has to be widened on purpose (unrest-game-ui already commits game sprites, with credits in NOTICE/README/footer, including under `?embed`). Add the Team Cherry credit wherever the map is shown.
 

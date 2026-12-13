@@ -16,7 +16,7 @@ const copy = async () => {
 }
 
 const load = () => {
-  message.value = importCode(pasted.value) ? 'Loaded your progress.' : 'That code is not a Whitewing progress code. It should start with ww1:'
+  message.value = importCode(pasted.value) ? 'Loaded your progress.' : 'That code is not a Fish List progress code. It should start with ww1:'
   if (message.value.startsWith('Loaded')) pasted.value = ''
 }
 

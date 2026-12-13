@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Copy the Silksong map (room images + rooms.json) rendered in unrest-game-ui into client/public/map/.
-# The map is rendered there (tools/silksong/map_render.py); whitewing only copies the output, so it still
+# The map is rendered there (tools/silksong/map_render.py); fish-list only copies the output, so it still
 # builds from a clean clone without unrest-game-ui.
 #   tools/sync-map.sh [path to unrest-game-ui]   (default: ../unrest-game-ui)
 set -euo pipefail

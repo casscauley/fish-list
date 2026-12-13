@@ -27,7 +27,7 @@ const regions = [...new Set(fish.map((f) => f.region))]
   <div v-else class="ww-page" :class="{ '-embed': embed }">
     <header class="ww-header">
       <div class="ww-header__row">
-        <h1 v-if="!embed" class="ww-header__title">Whitewing</h1>
+        <h1 v-if="!embed" class="ww-header__title">Fish List</h1>
         <ProgressActions />
       </div>
       <p v-if="!embed" class="ww-header__lede">A fish tracker for Hollow Knight: Silksong's Sea of Sorrow, laid out like Scratch's board. Click a fish when you catch it; hover for where it bites.</p>
@@ -46,7 +46,7 @@ const regions = [...new Set(fish.map((f) => f.region))]
 
     <footer class="ww-footer">
       <p>Catch spots come from the <a href="https://cixgaming.com/articles/silksong-sea-of-sorrow-fishing/">cixgaming fishing guide</a>. Some are still unconfirmed and say so in their tooltip.</p>
-      <p v-if="!embed">Fan-made and not affiliated with Team Cherry. <a href="https://github.com/casscauley/whitewing">Source on GitHub</a>.</p>
+      <p v-if="!embed">Fan-made and not affiliated with Team Cherry. <a href="https://github.com/casscauley/fish-list">Source on GitHub</a>.</p>
     </footer>
   </div>
 </template>

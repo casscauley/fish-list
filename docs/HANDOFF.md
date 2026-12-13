@@ -7,7 +7,7 @@ Read `CLAUDE.md` first, then **`docs/map-spec.md`**, which is the plan for the n
 - **The tracker works.** All 60 fish are on a 4-column board laid out like Scratch's in-game grid, with sprites, names, text, ring colors and order taken from the game files. Hovering a fish shows a tooltip, and filters dim fish rather than hiding them. Progress is saved in localStorage and moves between devices with a `ww1:` code. `?embed` gives the iframe version.
 - **The game-style theme is done** (commit `a395ca8`, spec phase 1): white on black, thin white rules, square corners and Cinzel headings. The palette tokens are `void`/`paper`/`mute`/`rule` in `client/src/css/app.css`. `FishSlot` takes a `selected` prop that shows the game's corner brackets. Nothing passes it yet; the map UI will.
 - **Fish to rooms is partly done** (commit `1978b9e`, spec phase 2). `tools/extract_fish.py` scans the scene bundles and writes each fish's `rooms` (scene → best catch chance) into `lib/reelbugs.json`, which is gitignored. It does **not** write them into `client/src/data/fish.json` yet. `docs/backlog/fish-rooms.md` lists the suspicious results to check.
-- **GitHub Pages is still not live.** Every deploy run fails at `configure-pages` with "Not Found" because Pages isn't enabled on the repo. Cass has to do this: Settings → Pages → Source: **GitHub Actions**, then re-run "Deploy to GitHub Pages". The site will be at https://casscauley.github.io/whitewing/. Until then, pushing to `main` doesn't publish anything.
+- **GitHub Pages is still not live.** Every deploy run fails at `configure-pages` with "Not Found" because Pages isn't enabled on the repo. Cass has to do this: Settings → Pages → Source: **GitHub Actions**, then re-run "Deploy to GitHub Pages". The site will be at https://casscauley.github.io/fish-list/ (the repo was renamed from whitewing). Until then, pushing to `main` doesn't publish anything.
 - **`a395ca8` hadn't been pushed** when this was written. Check with `git status -sb`, and ask before pushing.
 
 ## What to do next (from `docs/map-spec.md`)
@@ -21,7 +21,7 @@ Before building phase 4, ask Cass the open questions at the end of the spec: whi
 ## Setup
 
 ```
-cd client && npm install && npm run dev   # http://whitewing.localhost:5193/, bound to 0.0.0.0
+cd client && npm install && npm run dev   # http://fish-list.localhost:5193/, bound to 0.0.0.0
 ```
 
 Use Node 24 (`.nvmrc`; run `source ~/.nvm/nvm.sh && nvm use`). Node 20 is the default on this machine and Vite 8 complains about it. Python tools run from `.venv` (`.venv/bin/python -I ...`). Steam fetches need Cass's Steam Guard, so ask Cass to run `tools/fetch-depot.sh`.

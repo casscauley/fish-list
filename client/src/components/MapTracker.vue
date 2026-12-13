@@ -141,7 +141,7 @@ const tabs = [
   <div class="map-tracker" :class="{ '-embed': embed }">
     <aside ref="sidebar" class="map-tracker__sidebar" @mouseleave="hover = null">
       <div class="map-tracker__head">
-        <h1 v-if="!embed" class="map-tracker__title">Whitewing</h1>
+        <h1 v-if="!embed" class="map-tracker__title">Fish List</h1>
         <ProgressActions />
       </div>
       <nav class="map-tracker__tabs" role="tablist" aria-label="Mode">
@@ -161,7 +161,7 @@ const tabs = [
 
       <footer class="map-tracker__credits">
         <p>Map, fish and text from Hollow Knight: Silksong, © Team Cherry. Fan-made and not affiliated with Team Cherry.</p>
-        <p v-if="!embed"><a href="https://github.com/casscauley/whitewing">Source on GitHub</a></p>
+        <p v-if="!embed"><a href="https://github.com/casscauley/fish-list">Source on GitHub</a></p>
       </footer>
     </aside>
 
