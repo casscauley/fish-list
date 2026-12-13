@@ -117,11 +117,13 @@ The existing in-slot CSS tooltip (`.fish-slot__tip`) is dropped in the map layou
 
 ### Map behaviour
 
-- **Nothing selected:** every room at full strength.
-- **Fish selected:** rooms in its `rooms` stay at full strength, and every other room fades (about 0.18 opacity, like HK's `-fog-dim`, with the same 0.2s transition).
-- **On select, fit the view** to the selected fish's rooms (animated, with padding) if any of them is off-screen. Leave the view alone if they're all visible already, so clicking around the board doesn't jerk the map.
-- Hovering a highlighted room shows its name and that fish's odds there.
-- A selected fish with no rooms: nothing fades, and a small notice on the map says so.
+**Changed by Cass (2026-12-13): the map shows fish, not faded rooms.** Each fish's sprite is drawn on the map at the center of every room in its `rooms`. The rooms themselves never fade.
+
+- **Fish icons on the map:** one small sprite per (fish, room), placed at the room's center. A room with several fish shows them as a small cluster around its center (a tight grid or ring), so icons don't overlap. Caught fish look caught and uncaught fish look uncaught, matching the board (the sprite versus its colored ring, or a dimmer sprite; decide once it's on screen).
+- **Filters dim icons, not rooms.** Fish that don't match the filters dim on the map the same way they dim on the board (about 0.2 opacity). Nothing on the map fades because of a filter.
+- **Fish selected:** its icons on the map get the corner brackets (or a highlight ring), and the other fish's icons dim. On select, **fit the view** to its rooms (animated, with padding) if any are off-screen. Leave the view alone if they're all visible, so clicking around the board doesn't jerk the map.
+- **Hovering an icon on the map** shows the same popper as the board (fish, text, odds in that room). Clicking it acts like clicking the fish on the board in the current mode.
+- A selected fish with no rooms: a small notice on the map says so.
 
 ### State
 
@@ -137,12 +139,14 @@ The existing in-slot CSS tooltip (`.fish-slot__tip`) is dropped in the map layou
 
 Do these by hand or with a throwaway playwright script at 1280px and 1920px wide. In Find mode, select a fish, click it again to toggle, then pick another fish. In Complete mode, one click toggles. Set filters, go back to Find, and check that the board is dimmed and the Filters tab shows its dot. Check the popper beside the top and bottom slots. Pan and zoom, then select a fish whose rooms are off-screen. Reload and check that the mode and filters survive. Check `?embed` in an iframe 900px tall.
 
-## Open questions
+## Decisions (Cass, 2026-12-13)
 
-1. **Popper side:** I read "right:100% relative to the sidebar" as *anchored to the sidebar's right edge*, opening over the map (`left: 100%`). Is that right?
-2. **Filters and the map with nothing selected:** should an active filter also highlight the rooms of the fish it matches, or should the map only react to a selection? This spec says only a selection, for now.
-3. **Heading font:** Cinzel is in for now; swap it if it doesn't feel right.
-4. **Rooms in the popper:** just a count and the best odds, or a list of room names? Room names need human names for scenes, which the game may not provide.
+1. **Popper side:** anchored to the sidebar's right edge, opening over the map.
+2. **Map behaviour:** fish icons at room centers, and filters dim icons rather than rooms (see "Map behaviour").
+3. **Heading font:** Cinzel is fine. Matching the game's font isn't a priority.
+4. **Rooms in the popper:** list the room names and the count. The game's scene names are internal (`bay_cave_10`), so human names have to come from the map's area names or from guides. Until then, show the area plus the scene name.
+
+**Branching:** the Silksong map work in unrest-game-ui goes on its `native-map` branch, which is merged into main when done.
 
 ## Later (not in this spec)
 
