@@ -154,6 +154,10 @@ def main(write):
         print("in fish.json but not in game:", missing)
 
     if write:
+        if MAP_ROOMS.exists():
+            join_map(fish, text)
+        else:
+            print(f"no {MAP_ROOMS.relative_to(ROOT)}: run tools/sync-map.sh first to add rooms to fish.json")
         write_outputs(fish, current)
 
 
@@ -189,6 +193,118 @@ def scan_scenes():
     return result
 
 
+def scene_zones(scenes):
+    """Return {scene: MapZone name} for the given scenes, read from each scene's manager (`mapZone`).
+
+    Cached in lib/scene-zones.json; delete it after a game update.
+    """
+    cache = ROOT / "lib/scene-zones.json"
+    zones = json.loads(cache.read_text()) if cache.exists() else {}
+    if all(s in zones for s in scenes):
+        return zones
+    names = map_zone_enum()
+    for scene in scenes:
+        if scene in zones:
+            continue
+        for o in UnityPy.load(str(AA / "scenes_scenes_scenes" / f"{scene}.bundle")).objects:
+            if o.type.name == "MonoBehaviour":  # parse until the scene manager turns up
+                try:
+                    d = o.read_typetree()
+                except Exception:
+                    continue
+                if "mapZone" in d:
+                    zones[scene] = names[d["mapZone"]]
+                    break
+    cache.write_text(json.dumps(dict(sorted(zones.items())), indent=1))
+    return zones
+
+
+def map_zone_enum():
+    """GlobalEnums.MapZone value -> name, from Assembly-CSharp.dll (needs `dnfile` in .venv)."""
+    import dnfile
+
+    md = dnfile.dnPE(str(DATA / "Managed/Assembly-CSharp.dll")).net.mdtables
+    consts = {c.Parent.row_index: c.Value for c in md.Constant if c.Parent.table and c.Parent.table.name == "Field"}
+    enum = next(t for t in md.TypeDef if str(t.TypeName) == "MapZone" and str(t.TypeNamespace) == "GlobalEnums")
+    out = {}
+    for f in enum.FieldList:
+        if str(f.row.Name) != "value__":
+            v = consts[f.row_index]
+            out[int.from_bytes(bytes(getattr(v, "value", v)), "little")] = str(f.row.Name)
+    return out
+
+
+# Fishing scenes that don't have map rooms of their own name: None means "not on the map".
+SCENE_ALIASES = {
+    "aqueduct_05_festival": "aqueduct_05",  # the same room during the Flea Festival
+    "bay_open_sea": None,  # sailing between islands
+    "bay_raft": None,  # Reelers' Raft drifts between the islands
+    "bay_treasure_island": None,  # Hatchery Rock, not drawn on the map
+    "room_caravan_spa": None,  # inside the flea caravan, which moves
+}
+# Place names for Sea of Sorrow scenes, which all share one map zone (UNDERSEA): text keys from EN_Bay
+SEA_PLACES = {
+    "bay_island_clam": "BAY_LOCATION_CLAM", "bay_island_pillars": "BAY_LOCATION_PILLARS",
+    "bay_island_tavern": "BAY_LOCATION_TAVERN", "bay_island_twins": "BAY_LOCATION_TWINS",
+    "bay_island_test": "BAY_LOCATION_REEF", "bay_mansion": "BAY_LOCATION_MANSION", "bay_island": "BAY_LOCATION_BLUEISLAND",
+    "bay_treasure_island": "BAY_TREASURE_ISLAND_MAIN", "bay_raft": "BAY_LOCATION_RAFT", "bay_ship": "BAY_SHIP_MAIN",
+}
+MAP_ROOMS = ROOT / "client/public/map/rooms.json"
+SCENES_JSON = ROOT / "client/src/data/scenes.json"
+
+
+def join_map(fish, text):
+    """Point each fish's rooms at map rooms (spelled as on the map) and write scenes.json: zone name and box.
+
+    A map object belongs to the longest fishing scene its name starts with (Bay_Cave_05_right -> bay_cave_05,
+    Bay_Island_Clam_Top -> bay_island_clam, not bay_island). Fails on any fishing scene it can't place.
+    """
+    data = json.loads(MAP_ROOMS.read_text())
+    rooms = data["rooms"]
+    # Scenes the map marks without drawing them: a placeholder frame or just a point (interiors, side rooms)
+    undrawn = {u["scene"].lower(): u for u in data.get("scenes", [])}
+    scenes = sorted({s for f in fish for s in f["rooms"]})
+    targets = {s: SCENE_ALIASES.get(s, s) for s in scenes}
+    objects = {}
+    for r in rooms:
+        name = r["room"].split("~")[0].lower()
+        owners = [t for t in set(targets.values()) if t and (name == t or (name.startswith(t + "_") and not name[len(t) + 1].isdigit()))]
+        if owners:
+            objects.setdefault(max(owners, key=len), []).append(r)
+    for t in set(targets.values()):
+        if t and t not in objects and t in undrawn:
+            u = undrawn[t]
+            box = u.get("box") or [u["point"][0] - 20, u["point"][1] - 20, u["point"][0] + 20, u["point"][1] + 20]
+            objects[t] = [dict(room=u["scene"], box=box)]
+    unmatched = [s for s, t in targets.items() if t and t not in objects]
+    if unmatched:
+        raise SystemExit(f"fishing scenes with no map room (add to SCENE_ALIASES): {unmatched}")
+    zones = scene_zones(scenes)
+    zone_text = {k: v for (sheet, k), v in text.items() if sheet == "Map Zones"}
+    out = {}
+    for s in scenes:
+        t = targets[s]
+        objs = objects.get(t, [])
+        # Transparent placeholders (Bay_Island_Test) span more than the rooms you can see; use the visible ones
+        objs = [o for o in objs if not o.get("placeholder")] or objs
+        exact = next((o["room"] for o in objs if o["room"].lower() == t), None)
+        key = exact or (objs[0]["room"][: len(t)] if objs else "_".join(w.capitalize() for w in s.split("_")))
+        place = next((k for p, k in sorted(SEA_PLACES.items(), key=lambda kv: -len(kv[0])) if s == p or s.startswith(p + "_")), None)
+        zone = text.get(("Bay", place)) if place else zone_text.get(zones.get(s), zones.get(s))
+        box = [min(o["box"][0] for o in objs), min(o["box"][1] for o in objs),
+               max(o["box"][2] for o in objs), max(o["box"][3] for o in objs)] if objs else None
+        out[s] = dict(key=key, zone=zone, box=box)
+    for f in fish:
+        f["rooms"] = {out[s]["key"]: p for s, p in sorted(f["rooms"].items(), key=lambda kv: -kv[1])}
+    # An alias (aqueduct_05_festival) shares its room's key; the room's own scene describes it
+    scenes_json = {}
+    for s, v in sorted(out.items(), key=lambda kv: SCENE_ALIASES.get(kv[0], kv[0]) != kv[0]):
+        scenes_json.setdefault(v["key"], {"zone": v["zone"], "box": v["box"]})
+    SCENES_JSON.write_text(json.dumps(dict(sorted(scenes_json.items())), indent=1, ensure_ascii=False) + "\n")
+    print(f"{len(scenes_json)} fishing rooms -> {SCENES_JSON.relative_to(ROOT)}"
+          f" ({sum(1 for v in scenes_json.values() if v['box'] is None)} not on the map)")
+
+
 def write_outputs(fish, current):
     ICON_DIR.mkdir(parents=True, exist_ok=True)
     sprites = {}
@@ -210,6 +326,8 @@ def write_outputs(fish, current):
         img = img.crop(img.getbbox())
         img.save(ICON_DIR / f"{c['id']}.png", optimize=True)
         c["icon"] = f"fish/{c['id']}.png"
+        if "rooms" in g and MAP_ROOMS.exists():
+            c["rooms"] = g["rooms"]  # map room -> best catch chance (join_map)
         merged.append(c)
     FISH_JSON.write_text(json.dumps(merged, indent=1, ensure_ascii=False) + "\n")
     print(f"wrote {len(merged)} fish and icons")

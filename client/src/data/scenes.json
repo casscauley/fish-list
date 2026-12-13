@@ -1,0 +1,1346 @@
+{
+ "Abyss_03": {
+  "zone": "The Abyss",
+  "box": [
+   3023,
+   3319,
+   3159,
+   3471
+  ]
+ },
+ "Abyss_09": {
+  "zone": "The Abyss",
+  "box": [
+   2564,
+   2509,
+   2658,
+   3308
+  ]
+ },
+ "Aqueduct_01": {
+  "zone": "Putrified Ducts",
+  "box": [
+   3503,
+   711,
+   3931,
+   778
+  ]
+ },
+ "Aqueduct_03": {
+  "zone": "Putrified Ducts",
+  "box": [
+   3983,
+   847,
+   4424,
+   914
+  ]
+ },
+ "Aqueduct_04": {
+  "zone": "Putrified Ducts",
+  "box": [
+   3649,
+   846,
+   3931,
+   939
+  ]
+ },
+ "Aqueduct_05": {
+  "zone": "Putrified Ducts",
+  "box": [
+   4420,
+   757,
+   4955,
+   921
+  ]
+ },
+ "Aqueduct_06": {
+  "zone": "Putrified Ducts",
+  "box": [
+   4081,
+   657,
+   4322,
+   849
+  ]
+ },
+ "Aqueduct_08": {
+  "zone": "Putrified Ducts",
+  "box": [
+   3983,
+   812,
+   4083,
+   849
+  ]
+ },
+ "Arborium_05": {
+  "zone": "The Citadel",
+  "box": [
+   2890,
+   645,
+   3104,
+   686
+  ]
+ },
+ "Arborium_09": {
+  "zone": "The Citadel",
+  "box": [
+   2759,
+   609,
+   2837,
+   781
+  ]
+ },
+ "Bay_01": {
+  "zone": "Pharloom Bay",
+  "box": [
+   4586,
+   1424,
+   5132,
+   1593
+  ]
+ },
+ "Bay_03": {
+  "zone": "Pharloom Bay",
+  "box": [
+   4534,
+   1460,
+   4587,
+   1594
+  ]
+ },
+ "Bay_04": {
+  "zone": "Bilewater",
+  "box": [
+   4032,
+   1453,
+   4535,
+   1497
+  ]
+ },
+ "Bay_05": {
+  "zone": "Pharloom Bay",
+  "box": [
+   4944,
+   882,
+   5136,
+   1118
+  ]
+ },
+ "Bay_06": {
+  "zone": "Pharloom Bay",
+  "box": [
+   4602,
+   1184,
+   4735,
+   1324
+  ]
+ },
+ "Bay_Cave_01": {
+  "zone": "Drowned Depths",
+  "box": [
+   5876,
+   2807,
+   6102,
+   2863
+  ]
+ },
+ "Bay_Cave_02": {
+  "zone": "Drowned Depths",
+  "box": [
+   6447,
+   2989,
+   6816,
+   3063
+  ]
+ },
+ "Bay_Cave_03": {
+  "zone": "Drowned Depths",
+  "box": [
+   5659,
+   3126,
+   5984,
+   3175
+  ]
+ },
+ "Bay_Cave_04": {
+  "zone": "Drowned Depths",
+  "box": [
+   6131,
+   3059,
+   6441,
+   3136
+  ]
+ },
+ "Bay_Cave_05": {
+  "zone": "Drowned Depths",
+  "box": [
+   6073,
+   2946,
+   6445,
+   3060
+  ]
+ },
+ "Bay_Cave_06": {
+  "zone": "Drowned Depths",
+  "box": [
+   5982,
+   2918,
+   6101,
+   3172
+  ]
+ },
+ "Bay_Cave_07": {
+  "zone": "Drowned Depths",
+  "box": [
+   6554,
+   3152,
+   6770,
+   3256
+  ]
+ },
+ "Bay_Cave_08": {
+  "zone": "Drowned Depths",
+  "box": [
+   5407,
+   3143,
+   5661,
+   3188
+  ]
+ },
+ "Bay_Cave_10": {
+  "zone": "Drowned Depths",
+  "box": [
+   6268,
+   3319,
+   6441,
+   3496
+  ]
+ },
+ "Bay_Cave_11": {
+  "zone": "Drowned Depths",
+  "box": [
+   6815,
+   2906,
+   7140,
+   3028
+  ]
+ },
+ "Bay_Cave_12": {
+  "zone": "Drowned Depths",
+  "box": [
+   6439,
+   3107,
+   6556,
+   3348
+  ]
+ },
+ "Bay_Cave_Sub": {
+  "zone": "Drowned Depths",
+  "box": [
+   6066,
+   3096,
+   6267,
+   3159
+  ]
+ },
+ "Bay_Fort_01": {
+  "zone": "Scourer’s Fort",
+  "box": [
+   5398,
+   2597,
+   5625,
+   2702
+  ]
+ },
+ "Bay_Fort_02": {
+  "zone": "Scourer’s Fort",
+  "box": [
+   5624,
+   2448,
+   5720,
+   2701
+  ]
+ },
+ "Bay_Fort_07": {
+  "zone": "Scourer’s Fort",
+  "box": [
+   5769,
+   2596,
+   6169,
+   2702
+  ]
+ },
+ "Bay_Island": {
+  "zone": "Gamorga",
+  "box": [
+   5529,
+   1162,
+   6240,
+   1526
+  ]
+ },
+ "Bay_Island_Basement": {
+  "zone": "Gamorga",
+  "box": [
+   5766,
+   1476,
+   5955,
+   1912
+  ]
+ },
+ "Bay_Island_Basement_03": {
+  "zone": "Gamorga",
+  "box": [
+   5369,
+   1781,
+   5802,
+   1914
+  ]
+ },
+ "Bay_Island_Clam": {
+  "zone": "Clambite Cove",
+  "box": [
+   5836,
+   418,
+   6301,
+   763
+  ]
+ },
+ "Bay_Island_Pillars": {
+  "zone": "The Pillars",
+  "box": [
+   6414,
+   807,
+   6741,
+   1103
+  ]
+ },
+ "Bay_Island_Tavern": {
+  "zone": "The Salty Shell",
+  "box": [
+   6388,
+   439,
+   6620,
+   621
+  ]
+ },
+ "Bay_Island_Test": {
+  "zone": "Sharpshoal Reef",
+  "box": [
+   5363,
+   960,
+   6271,
+   1077
+  ]
+ },
+ "Bay_Island_Twins": {
+  "zone": "Twin Isles",
+  "box": [
+   5320,
+   449,
+   5713,
+   653
+  ]
+ },
+ "Bay_Mansion": {
+  "zone": "Saltbreak Manor",
+  "box": [
+   6321,
+   2029,
+   6830,
+   2296
+  ]
+ },
+ "Bay_Mansion_Basement": {
+  "zone": "Saltbreak Manor",
+  "box": [
+   6444,
+   2293,
+   6629,
+   2374
+  ]
+ },
+ "Bay_Open_Sea": {
+  "zone": "Undersea",
+  "box": null
+ },
+ "Bay_Raft": {
+  "zone": "Reelers’ Raft",
+  "box": null
+ },
+ "Bay_Treasure_Island": {
+  "zone": "Hatchery Rock",
+  "box": null
+ },
+ "Bone_02": {
+  "zone": "The Marrow",
+  "box": [
+   1655,
+   2708,
+   1924,
+   2785
+  ]
+ },
+ "Bone_09": {
+  "zone": "The Marrow",
+  "box": [
+   2141,
+   2705,
+   2430,
+   2786
+  ]
+ },
+ "Bone_16": {
+  "zone": "The Marrow",
+  "box": [
+   1923,
+   2675,
+   2143,
+   2789
+  ]
+ },
+ "Bone_East_01": {
+  "zone": "Deep Docks",
+  "box": [
+   2663,
+   2688,
+   2733,
+   2815
+  ]
+ },
+ "Bone_East_02": {
+  "zone": "Far Fields",
+  "box": [
+   3054,
+   2752,
+   3304,
+   2812
+  ]
+ },
+ "Bone_East_02b": {
+  "zone": "Far Fields",
+  "box": [
+   3300,
+   2751,
+   3591,
+   2813
+  ]
+ },
+ "Bone_East_07": {
+  "zone": "Far Fields",
+  "box": [
+   3589,
+   2587,
+   3659,
+   2903
+  ]
+ },
+ "Bone_East_08": {
+  "zone": "Far Fields",
+  "box": [
+   3657,
+   2823,
+   3907,
+   2906
+  ]
+ },
+ "Bone_East_09": {
+  "zone": "Far Fields",
+  "box": [
+   3906,
+   2766,
+   4070,
+   2932
+  ]
+ },
+ "Bone_East_12": {
+  "zone": "Deep Docks",
+  "box": [
+   2732,
+   2760,
+   3002,
+   2812
+  ]
+ },
+ "Bone_East_14": {
+  "zone": "Far Fields",
+  "box": [
+   4068,
+   2800,
+   4304,
+   2932
+  ]
+ },
+ "Bone_East_14b": {
+  "zone": "Far Fields",
+  "box": [
+   4301,
+   2807,
+   4582,
+   2930
+  ]
+ },
+ "Bone_East_LavaChallenge": {
+  "zone": "Far Fields",
+  "box": [
+   4362,
+   2859,
+   4402,
+   2899
+  ]
+ },
+ "Bonegrave": {
+  "zone": "Bone Bottom",
+  "box": [
+   402,
+   2658,
+   739,
+   2806
+  ]
+ },
+ "Crawl_02": {
+  "zone": "Wormways",
+  "box": [
+   668,
+   2357,
+   721,
+   2612
+  ]
+ },
+ "Dock_02": {
+  "zone": "Deep Docks",
+  "box": [
+   2955,
+   2842,
+   3161,
+   3027
+  ]
+ },
+ "Dock_02b": {
+  "zone": "Deep Docks",
+  "box": [
+   3109,
+   2831,
+   3311,
+   3026
+  ]
+ },
+ "Dock_03c": {
+  "zone": "Deep Docks",
+  "box": [
+   3309,
+   2903,
+   3527,
+   3026
+  ]
+ },
+ "Dock_03d": {
+  "zone": "Deep Docks",
+  "box": [
+   3327,
+   2899,
+   3486,
+   2947
+  ]
+ },
+ "Dock_04": {
+  "zone": "Deep Docks",
+  "box": [
+   2668,
+   2882,
+   2725,
+   3069
+  ]
+ },
+ "Dock_05": {
+  "zone": "Deep Docks",
+  "box": [
+   2732,
+   2740,
+   2782,
+   2771
+  ]
+ },
+ "Dock_08": {
+  "zone": "Deep Docks",
+  "box": [
+   2428,
+   2735,
+   2599,
+   2778
+  ]
+ },
+ "Dock_09": {
+  "zone": "Deep Docks",
+  "box": [
+   2825,
+   2990,
+   2956,
+   3039
+  ]
+ },
+ "Dock_11": {
+  "zone": "Deep Docks",
+  "box": [
+   2825,
+   3094,
+   3067,
+   3219
+  ]
+ },
+ "Dock_12": {
+  "zone": "Deep Docks",
+  "box": [
+   3065,
+   3058,
+   3142,
+   3147
+  ]
+ },
+ "Dock_13": {
+  "zone": "Deep Docks",
+  "box": [
+   2729,
+   3062,
+   2780,
+   3186
+  ]
+ },
+ "Dock_15": {
+  "zone": "Deep Docks",
+  "box": [
+   2779,
+   3001,
+   2826,
+   3137
+  ]
+ },
+ "Dock_16": {
+  "zone": "Deep Docks",
+  "box": [
+   2440,
+   2783,
+   2547,
+   2850
+  ]
+ },
+ "Dust_02": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3423,
+   1774,
+   3494,
+   1993
+  ]
+ },
+ "Dust_04": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3492,
+   1780,
+   3663,
+   1910
+  ]
+ },
+ "Dust_05": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3212,
+   1729,
+   3774,
+   1776
+  ]
+ },
+ "Dust_06": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3772,
+   1603,
+   3836,
+   1904
+  ]
+ },
+ "Dust_09": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3196,
+   1313,
+   3495,
+   1658
+  ]
+ },
+ "Dust_10": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3336,
+   1825,
+   3424,
+   1883
+  ]
+ },
+ "Dust_11": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3835,
+   1866,
+   4031,
+   1919
+  ]
+ },
+ "Dust_Barb": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3675,
+   1982,
+   3724,
+   2038
+  ]
+ },
+ "Greymoor_03": {
+  "zone": "Greymoor",
+  "box": [
+   3011,
+   1880,
+   3204,
+   2152
+  ]
+ },
+ "Greymoor_08": {
+  "zone": "Greymoor",
+  "box": [
+   2466,
+   2235,
+   2695,
+   2302
+  ]
+ },
+ "Greymoor_12": {
+  "zone": "Greymoor",
+  "box": [
+   3202,
+   2047,
+   3502,
+   2103
+  ]
+ },
+ "Greymoor_13": {
+  "zone": "Greymoor",
+  "box": [
+   3203,
+   2107,
+   3502,
+   2149
+  ]
+ },
+ "Greymoor_15": {
+  "zone": "Greymoor",
+  "box": [
+   3865,
+   2046,
+   4006,
+   2183
+  ]
+ },
+ "Greymoor_15b": {
+  "zone": "Greymoor",
+  "box": [
+   4002,
+   2091,
+   4236,
+   2182
+  ]
+ },
+ "Greymoor_16": {
+  "zone": "Greymoor",
+  "box": [
+   2694,
+   2230,
+   2972,
+   2326
+  ]
+ },
+ "Greymoor_21": {
+  "zone": "Greymoor",
+  "box": [
+   3326,
+   2147,
+   3447,
+   2196
+  ]
+ },
+ "Greymoor_24": {
+  "zone": "Greymoor",
+  "box": [
+   3202,
+   1996,
+   3359,
+   2048
+  ]
+ },
+ "Hang_02": {
+  "zone": "High Halls",
+  "box": [
+   2031,
+   630,
+   2208,
+   718
+  ]
+ },
+ "Hang_03": {
+  "zone": "High Halls",
+  "box": [
+   2207,
+   372,
+   2267,
+   709
+  ]
+ },
+ "Hang_09": {
+  "zone": "High Halls",
+  "box": [
+   2326,
+   577,
+   2417,
+   640
+  ]
+ },
+ "Hang_10": {
+  "zone": "High Halls",
+  "box": [
+   2258,
+   640,
+   2417,
+   706
+  ]
+ },
+ "Hang_13": {
+  "zone": "High Halls",
+  "box": [
+   2266,
+   479,
+   2418,
+   587
+  ]
+ },
+ "Peak_02": {
+  "zone": "Mount Fay",
+  "box": [
+   867,
+   807,
+   1047,
+   1167
+  ]
+ },
+ "Peak_04": {
+  "zone": "Mount Fay",
+  "box": [
+   317,
+   950,
+   689,
+   1007
+  ]
+ },
+ "Peak_05c": {
+  "zone": "Mount Fay",
+  "box": [
+   538,
+   750,
+   683,
+   922
+  ]
+ },
+ "Peak_05e": {
+  "zone": "Mount Fay",
+  "box": [
+   681,
+   748,
+   870,
+   854
+  ]
+ },
+ "Peak_06": {
+  "zone": "Mount Fay",
+  "box": [
+   889,
+   730,
+   929,
+   770
+  ]
+ },
+ "Room_CrowCourt_02": {
+  "zone": "Greymoor",
+  "box": [
+   4119,
+   2180,
+   4159,
+   2220
+  ]
+ },
+ "Room_Forge": {
+  "zone": "Deep Docks",
+  "box": [
+   2724,
+   2808,
+   2957,
+   2916
+  ]
+ },
+ "Shadow_01": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3825,
+   938,
+   3941,
+   1238
+  ]
+ },
+ "Shadow_02": {
+  "zone": "Bilewater",
+  "box": [
+   3825,
+   1262,
+   3940,
+   1581
+  ]
+ },
+ "Shadow_03": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3939,
+   1535,
+   4194,
+   1606
+  ]
+ },
+ "Shadow_04": {
+  "zone": "Bilewater",
+  "box": [
+   3493,
+   1502,
+   3627,
+   1656
+  ]
+ },
+ "Shadow_04b": {
+  "zone": "Bilewater",
+  "box": [
+   3623,
+   1525,
+   3827,
+   1584
+  ]
+ },
+ "Shadow_05": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3834,
+   1681,
+   4195,
+   1773
+  ]
+ },
+ "Shadow_08": {
+  "zone": "Bilewater",
+  "box": [
+   4342,
+   1133,
+   4483,
+   1227
+  ]
+ },
+ "Shadow_09": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4190,
+   1570,
+   4432,
+   1723
+  ]
+ },
+ "Shadow_10": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4141,
+   1030,
+   4487,
+   1134
+  ]
+ },
+ "Shadow_11": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3987,
+   1222,
+   4051,
+   1404
+  ]
+ },
+ "Shadow_12": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4131,
+   955,
+   4487,
+   1028
+  ]
+ },
+ "Shadow_13": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4050,
+   1253,
+   4516,
+   1352
+  ]
+ },
+ "Shadow_15": {
+  "zone": "Bilewater",
+  "box": [
+   3773,
+   1039,
+   3860,
+   1151
+  ]
+ },
+ "Shadow_16": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3939,
+   1078,
+   4142,
+   1162
+  ]
+ },
+ "Shadow_18": {
+  "zone": "Bilewater",
+  "box": [
+   3940,
+   955,
+   4132,
+   1024
+  ]
+ },
+ "Shadow_19": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4486,
+   961,
+   4630,
+   1124
+  ]
+ },
+ "Shadow_20": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3409,
+   1396,
+   3778,
+   1507
+  ]
+ },
+ "Shadow_21": {
+  "zone": "Bilewater",
+  "box": [
+   3930,
+   1491,
+   4120,
+   1536
+  ]
+ },
+ "Shadow_22": {
+  "zone": "Sinner’s Road",
+  "box": [
+   3606,
+   1234,
+   3711,
+   1397
+  ]
+ },
+ "Shadow_24": {
+  "zone": "Bilewater",
+  "box": [
+   4556,
+   955,
+   4890,
+   1008
+  ]
+ },
+ "Shadow_27": {
+  "zone": "Bilewater",
+  "box": [
+   3994,
+   1181,
+   4344,
+   1226
+  ]
+ },
+ "Shadow_28": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4114,
+   1603,
+   4219,
+   1663
+  ]
+ },
+ "Shadow_Weavehome": {
+  "zone": "Sinner’s Road",
+  "box": [
+   4417,
+   1682,
+   4706,
+   1744
+  ]
+ },
+ "Shellwood_01": {
+  "zone": "Shellwood",
+  "box": [
+   1832,
+   2140,
+   2054,
+   2297
+  ]
+ },
+ "Shellwood_02": {
+  "zone": "Shellwood",
+  "box": [
+   1706,
+   2136,
+   1833,
+   2294
+  ]
+ },
+ "Shellwood_04b": {
+  "zone": "Shellwood",
+  "box": [
+   1137,
+   2234,
+   1496,
+   2282
+  ]
+ },
+ "Shellwood_11": {
+  "zone": "Shellwood",
+  "box": [
+   1395,
+   1957,
+   1564,
+   2034
+  ]
+ },
+ "Shellwood_13": {
+  "zone": "Shellwood",
+  "box": [
+   1912,
+   1975,
+   2137,
+   2061
+  ]
+ },
+ "Shellwood_14": {
+  "zone": "Shellwood",
+  "box": [
+   1563,
+   2104,
+   1777,
+   2140
+  ]
+ },
+ "Shellwood_16": {
+  "zone": "Shellwood",
+  "box": [
+   1562,
+   2247,
+   1707,
+   2280
+  ]
+ },
+ "Shellwood_18": {
+  "zone": "Shellwood",
+  "box": [
+   1684,
+   1968,
+   1914,
+   2013
+  ]
+ },
+ "Shellwood_19": {
+  "zone": "Shellwood",
+  "box": [
+   1307,
+   2065,
+   1496,
+   2109
+  ]
+ },
+ "Shellwood_20": {
+  "zone": "Shellwood",
+  "box": [
+   1683,
+   2017,
+   1833,
+   2085
+  ]
+ },
+ "Shellwood_25": {
+  "zone": "Shellwood",
+  "box": [
+   1552,
+   2303,
+   2028,
+   2360
+  ]
+ },
+ "Shellwood_26": {
+  "zone": "Shellwood",
+  "box": [
+   1684,
+   1848,
+   1920,
+   1976
+  ]
+ },
+ "Slab_03": {
+  "zone": "The Slab",
+  "box": [
+   1327,
+   753,
+   1431,
+   1238
+  ]
+ },
+ "Slab_07": {
+  "zone": "The Slab",
+  "box": [
+   1245,
+   1169,
+   1382,
+   1234
+  ]
+ },
+ "Slab_12": {
+  "zone": "The Slab",
+  "box": [
+   1430,
+   1205,
+   1604,
+   1231
+  ]
+ },
+ "Sprintmaster_Cave": {
+  "zone": "Far Fields",
+  "box": [
+   4680,
+   2513,
+   4720,
+   2553
+  ]
+ },
+ "Tut_02": {
+  "zone": "Moss Grotto",
+  "box": [
+   733,
+   2887,
+   966,
+   2981
+  ]
+ },
+ "Under_13": {
+  "zone": "Underworks",
+  "box": [
+   2567,
+   1487,
+   2653,
+   1699
+  ]
+ },
+ "Under_18": {
+  "zone": "Underworks",
+  "box": [
+   2651,
+   1537,
+   2727,
+   1615
+  ]
+ },
+ "Under_19": {
+  "zone": "The Citadel",
+  "box": [
+   2651,
+   1662,
+   2938,
+   1700
+  ]
+ },
+ "Under_19b": {
+  "zone": "The Citadel",
+  "box": [
+   2654,
+   1618,
+   2870,
+   1662
+  ]
+ },
+ "Weave_03": {
+  "zone": "Weavenest Atla",
+  "box": [
+   801,
+   2985,
+   1265,
+   3042
+  ]
+ },
+ "Weave_05b": {
+  "zone": "Weavenest Atla",
+  "box": [
+   1607,
+   2890,
+   1804,
+   2966
+  ]
+ },
+ "Weave_07": {
+  "zone": "Weavenest Atla",
+  "box": [
+   1264,
+   2978,
+   1368,
+   3018
+  ]
+ },
+ "Weave_08": {
+  "zone": "Weavenest Atla",
+  "box": [
+   1536,
+   2867,
+   1610,
+   2953
+  ]
+ },
+ "Weave_11": {
+  "zone": "Weavenest Atla",
+  "box": [
+   1165,
+   2932,
+   1368,
+   2979
+  ]
+ },
+ "Wisp_02": {
+  "zone": "Wisp Thicket",
+  "box": [
+   2299,
+   1834,
+   2696,
+   1903
+  ]
+ },
+ "Wisp_07": {
+  "zone": "Wisp Thicket",
+  "box": [
+   2856,
+   1795,
+   3179,
+   1856
+  ]
+ }
+}

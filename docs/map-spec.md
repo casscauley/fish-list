@@ -9,8 +9,8 @@ The model for the new UI is the Hollow Knight progression map in `~/projects/unr
 | # | What | Size | Depends on |
 |---|---|---|---|
 | 1 | Game-style theme: black background, white text | small, **done 2026-12-13** | none |
-| 2 | Fish → rooms data in `fish.json` | small to medium, already started | scene bundles (downloaded) |
-| 3 | Render the Silksong map from the game files | large, its own project | none |
+| 2 | Fish → rooms data in `fish.json` | small to medium, **done 2026-12-13** | scene bundles (downloaded) |
+| 3 | Render the Silksong map from the game files | large, **done 2026-12-13** (unrest-game-ui `native-map`) | none |
 | 4 | Map tracker UI: sidebar, modes, popper, room fading | medium | 2 and 3 |
 
 Phases 1 and 2 can ship on their own. Phase 4 can begin against a placeholder map (rooms as plain boxes from the phase 3 manifest) before the room art is done.

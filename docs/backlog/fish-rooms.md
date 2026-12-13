@@ -1,5 +1,7 @@
 # Show fish rooms in the tracker
 
+**Data done (2026-12-13):** `fish.json` has `rooms` keyed by map room and `scenes.json` has zone names and boxes. What's left is the map UI (`docs/map-spec.md`, phase 4) and the notes below.
+
 **Done:** `tools/extract_fish.py` scans the scene bundles (fetch `tools/filelist-scenes.txt`, ~3 GB) and adds `rooms` to each fish in `lib/reelbugs.json`: scene name → best catch chance. Every body of water or lava in a scene has a `reelbugGroup` (and sometimes a `reelbugGroupPersistent`). 159 scenes have one. The scan is cached in `lib/scene-groups.json`.
 
 **Left:**

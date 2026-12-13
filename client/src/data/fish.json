@@ -8,7 +8,12 @@
   "description": "Common ocean dweller. Swims close to coastlines in small schools, searching for food.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/spindlefin.png"
+  "icon": "fish/spindlefin.png",
+  "rooms": {
+   "Bay_Island_Pillars": 1.0,
+   "Bay_Island_Twins": 1.0,
+   "Bay_Island_Tavern": 0.5
+  }
  },
  {
   "id": "slig",
@@ -19,7 +24,19 @@
   "description": "Soft, tentacled creature that floats along ocean currents, feeding on detritus.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/slig.png"
+  "icon": "fish/slig.png",
+  "rooms": {
+   "Bay_01": 1.0,
+   "Bay_03": 1.0,
+   "Bay_04": 1.0,
+   "Bay_Cave_01": 1.0,
+   "Bay_Island_Tavern": 1.0,
+   "Bay_Island_Twins": 0.800000011920929,
+   "Bay_Fort_02": 0.5,
+   "Shadow_Weavehome": 0.5,
+   "Bay_Fort_01": 0.30000001192092896,
+   "Bay_Fort_07": 0.30000001192092896
+  }
  },
  {
   "id": "squibble",
@@ -30,7 +47,18 @@
   "description": "Larval form of a Squib. A more effective swimmer than its parents, but cannot yet emerge from the water.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/squibble.png"
+  "icon": "fish/squibble.png",
+  "rooms": {
+   "Bay_01": 1.0,
+   "Bay_03": 1.0,
+   "Bay_04": 1.0,
+   "Bay_Fort_01": 1.0,
+   "Bay_Fort_02": 1.0,
+   "Bay_Fort_07": 1.0,
+   "Bay_Mansion": 1.0,
+   "Bay_Island_Twins": 0.800000011920929,
+   "Shadow_Weavehome": 0.5
+  }
  },
  {
   "id": "flinnlin",
@@ -41,7 +69,15 @@
   "description": "Flighty and fast bug that, upon reaching adulthood, can briefly fly above the water’s surface.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/flinnlin.png"
+  "icon": "fish/flinnlin.png",
+  "rooms": {
+   "Bay_Mansion": 1.0,
+   "Bay_Open_Sea": 1.0,
+   "Bay_Fort_01": 0.6000000238418579,
+   "Bay_Fort_07": 0.6000000238418579,
+   "Bay_Raft": 0.30000001192092896,
+   "Bay_Treasure_Island": 0.10000000149011612
+  }
  },
  {
   "id": "sea-criggle",
@@ -52,7 +88,11 @@
   "description": "Crusty crawler that lives amongst large herds upon Pharloom Bay’s shallow reefs.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/sea-criggle.png"
+  "icon": "fish/sea-criggle.png",
+  "rooms": {
+   "Bay_Island_Clam": 1.0,
+   "Bay_01": 0.5
+  }
  },
  {
   "id": "salt-urchin",
@@ -63,7 +103,11 @@
   "description": "Common ocean creature. Filters salt from the water to fortify its shell.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/salt-urchin.png"
+  "icon": "fish/salt-urchin.png",
+  "rooms": {
+   "Bay_Island_Clam": 1.0,
+   "Bay_Island_Tavern": 1.0
+  }
  },
  {
   "id": "cuegong",
@@ -74,7 +118,11 @@
   "description": "Soft cylindrical creature that can suction nutrients through its dual mouths.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/cuegong.png"
+  "icon": "fish/cuegong.png",
+  "rooms": {
+   "Bay_Island_Pillars": 1.0,
+   "Bay_Mansion": 1.0
+  }
  },
  {
   "id": "shell-hermit",
@@ -85,7 +133,10 @@
   "description": "Soft crustacean inhabiting a discarded shell for defence. As it grows larger, it will seek out new shells.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/shell-hermit.png"
+  "icon": "fish/shell-hermit.png",
+  "rooms": {
+   "Bay_Island_Test": 1.0
+  }
  },
  {
   "id": "pod-hermit",
@@ -96,7 +147,10 @@
   "description": "Soft crustacean inhabiting a hollowed-out seagrass pod. The pod provides defence as well as nutrition.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/pod-hermit.png"
+  "icon": "fish/pod-hermit.png",
+  "rooms": {
+   "Bay_Island_Test": 0.5
+  }
  },
  {
   "id": "cone-hermit",
@@ -107,7 +161,10 @@
   "description": "Soft crustacean inhabiting a discarded cone-crust. The hard, sharp material can be used as a weapon.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/cone-hermit.png"
+  "icon": "fish/cone-hermit.png",
+  "rooms": {
+   "Bay_Island_Test": 1.0
+  }
  },
  {
   "id": "red-grendis",
@@ -118,7 +175,12 @@
   "description": "Vibrant swimmer with a thick-plated mask and pointed claws. An effective hunter of smaller seabugs.",
   "hint": "They swim the vast, dark sea.",
   "color": "#56add6",
-  "icon": "fish/red-grendis.png"
+  "icon": "fish/red-grendis.png",
+  "rooms": {
+   "Bay_Island_Pillars": 1.0,
+   "Bay_Island_Clam": 0.5,
+   "Bay_Treasure_Island": 0.5
+  }
  },
  {
   "id": "plasmified-squibble",
@@ -129,7 +191,16 @@
   "description": "Larval form of a Squib, overtaken by Plasmium. It glows faintly with liquid life.",
   "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
   "color": "#4377cd",
-  "icon": "fish/plasmified-squibble.png"
+  "icon": "fish/plasmified-squibble.png",
+  "rooms": {
+   "Bay_Island": 1.0,
+   "Bay_Mansion_Basement": 1.0,
+   "Bay_Island_Basement": 0.5,
+   "Bay_Island_Basement_03": 0.5,
+   "Bay_Raft": 0.5,
+   "Bay_Treasure_Island": 0.5,
+   "Bay_Mansion": 0.15000000596046448
+  }
  },
  {
   "id": "watertokk",
@@ -140,7 +211,12 @@
   "description": "Small swimmer deformed and distended by a cursed substance.",
   "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
   "color": "#4377cd",
-  "icon": "fish/watertokk.png"
+  "icon": "fish/watertokk.png",
+  "rooms": {
+   "Bay_Island": 1.0,
+   "Bay_Island_Basement": 0.25,
+   "Bay_Island_Basement_03": 0.25
+  }
  },
  {
   "id": "plasmella",
@@ -151,7 +227,12 @@
   "description": "Gelatinous ocean drifter overtaken by a mysterious substance. Its innards pulse with glowing light.",
   "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
   "color": "#4377cd",
-  "icon": "fish/plasmella.png"
+  "icon": "fish/plasmella.png",
+  "rooms": {
+   "Bay_Island": 0.699999988079071,
+   "Bay_Island_Basement": 0.15000000596046448,
+   "Bay_Island_Basement_03": 0.15000000596046448
+  }
  },
  {
   "id": "sorsha",
@@ -162,7 +243,20 @@
   "description": "Mysterious ocean creature, often found dancing in large schools.",
   "hint": "In wet caves choked with salt and kelp.",
   "color": "#54c3b5",
-  "icon": "fish/sorsha.png"
+  "icon": "fish/sorsha.png",
+  "rooms": {
+   "Bay_Cave_01": 1.0,
+   "Bay_Cave_02": 1.0,
+   "Bay_Cave_03": 1.0,
+   "Bay_Cave_04": 1.0,
+   "Bay_Cave_05": 1.0,
+   "Bay_Cave_06": 1.0,
+   "Bay_Cave_07": 1.0,
+   "Bay_Cave_08": 1.0,
+   "Bay_Cave_11": 1.0,
+   "Bay_Cave_12": 1.0,
+   "Bay_Cave_Sub": 1.0
+  }
  },
  {
   "id": "lydra",
@@ -173,7 +267,20 @@
   "description": "Nimble parasitic bug armed with needle-sharp fangs.",
   "hint": "In wet caves choked with salt and kelp.",
   "color": "#54c3b5",
-  "icon": "fish/lydra.png"
+  "icon": "fish/lydra.png",
+  "rooms": {
+   "Bay_Cave_01": 1.0,
+   "Bay_Cave_02": 1.0,
+   "Bay_Cave_04": 1.0,
+   "Bay_Cave_05": 1.0,
+   "Bay_Cave_07": 1.0,
+   "Bay_Cave_11": 1.0,
+   "Bay_Cave_12": 1.0,
+   "Bay_Cave_Sub": 1.0,
+   "Bay_Cave_03": 0.5,
+   "Bay_Cave_06": 0.5,
+   "Bay_Cave_08": 0.5
+  }
  },
  {
   "id": "laoma",
@@ -184,7 +291,20 @@
   "description": "Frilled gelatinous dweller of the Undersea’s deeper caves. Survives only in the dampest environments.",
   "hint": "In wet caves choked with salt and kelp.",
   "color": "#54c3b5",
-  "icon": "fish/laoma.png"
+  "icon": "fish/laoma.png",
+  "rooms": {
+   "Bay_Cave_02": 1.0,
+   "Bay_Cave_03": 1.0,
+   "Bay_Cave_06": 1.0,
+   "Bay_Cave_08": 1.0,
+   "Bay_Cave_11": 1.0,
+   "Bay_Cave_01": 0.4000000059604645,
+   "Bay_Cave_04": 0.4000000059604645,
+   "Bay_Cave_05": 0.4000000059604645,
+   "Bay_Cave_07": 0.4000000059604645,
+   "Bay_Cave_12": 0.4000000059604645,
+   "Bay_Cave_Sub": 0.4000000059604645
+  }
  },
  {
   "id": "sea-gel",
@@ -195,7 +315,20 @@
   "description": "Simple gelatinous creature of the Undersea’s deeper, greener caverns.",
   "hint": "In wet caves choked with salt and kelp.",
   "color": "#54c3b5",
-  "icon": "fish/sea-gel.png"
+  "icon": "fish/sea-gel.png",
+  "rooms": {
+   "Bay_Cave_01": 1.0,
+   "Bay_Cave_04": 1.0,
+   "Bay_Cave_05": 1.0,
+   "Bay_Cave_02": 0.800000011920929,
+   "Bay_Cave_11": 0.800000011920929,
+   "Bay_Cave_03": 0.5,
+   "Bay_Cave_06": 0.5,
+   "Bay_Cave_07": 0.5,
+   "Bay_Cave_08": 0.5,
+   "Bay_Cave_12": 0.5,
+   "Bay_Cave_Sub": 0.5
+  }
  },
  {
   "id": "plasmified-gel",
@@ -206,7 +339,20 @@
   "description": "Gelatinous creature imbued with a foreign substance. If harmed, it will quickly regenerate to full form.",
   "hint": "In wet caves choked with salt and kelp.\nTheir shell has been overtaken by a foreign substance.",
   "color": "#54c3b5",
-  "icon": "fish/plasmified-gel.png"
+  "icon": "fish/plasmified-gel.png",
+  "rooms": {
+   "Bay_Cave_02": 1.0,
+   "Bay_Cave_03": 1.0,
+   "Bay_Cave_06": 1.0,
+   "Bay_Cave_07": 1.0,
+   "Bay_Cave_08": 1.0,
+   "Bay_Cave_11": 1.0,
+   "Bay_Cave_12": 1.0,
+   "Bay_Cave_Sub": 1.0,
+   "Bay_Cave_01": 0.5,
+   "Bay_Cave_04": 0.5,
+   "Bay_Cave_05": 0.5
+  }
  },
  {
   "id": "plasmamor",
@@ -217,7 +363,21 @@
   "description": "Deep-dwelling ocean creature overtaken by Plasmium. Bright orbs of the substance pulse along its length.",
   "hint": "In wet caves choked with salt and kelp.\nTheir shell has been overtaken by a foreign substance.",
   "color": "#54c3b5",
-  "icon": "fish/plasmamor.png"
+  "icon": "fish/plasmamor.png",
+  "rooms": {
+   "Bay_Cave_07": 0.800000011920929,
+   "Bay_Cave_12": 0.800000011920929,
+   "Bay_Cave_Sub": 0.800000011920929,
+   "Bay_Cave_02": 0.5,
+   "Bay_Cave_03": 0.5,
+   "Bay_Cave_06": 0.5,
+   "Bay_Cave_08": 0.5,
+   "Bay_Cave_11": 0.5,
+   "Bay_Cave_01": 0.30000001192092896,
+   "Bay_Cave_04": 0.30000001192092896,
+   "Bay_Cave_05": 0.30000001192092896,
+   "Bay_Cave_10": 0.30000001192092896
+  }
  },
  {
   "id": "grand-sea-gel",
@@ -228,7 +388,10 @@
   "description": "Simple gelatinous creature grown large after a long life of scavenging upon the deep ocean floor. It will live indefinitely if not eaten by predators.",
   "hint": "They wait in the dark at the sea’s deepest depth.",
   "color": "#46b7a9",
-  "icon": "fish/grand-sea-gel.png"
+  "icon": "fish/grand-sea-gel.png",
+  "rooms": {
+   "Bay_Cave_10": 0.5
+  }
  },
  {
   "id": "ladys-veil",
@@ -239,7 +402,10 @@
   "description": "Deep-dwelling ocean creature. Admired for its pearls that pulse in many colours.",
   "hint": "They wait in the dark at the sea’s deepest depth.",
   "color": "#46b7a9",
-  "icon": "fish/ladys-veil.png"
+  "icon": "fish/ladys-veil.png",
+  "rooms": {
+   "Bay_Cave_10": 0.800000011920929
+  }
  },
  {
   "id": "mosspuggle",
@@ -251,7 +417,13 @@
   "description": "Aquatic herbivore that lives its whole life in algae-filled lakes. A relative of the mossy bugs that live above the water.",
   "hint": "In vibrant moss, far from these waters.",
   "color": "#cdfca5",
-  "icon": "fish/mosspuggle.png"
+  "icon": "fish/mosspuggle.png",
+  "rooms": {
+   "Crawl_02": 0.6000000238418579,
+   "Tut_02": 0.6000000238418579,
+   "Weave_11": 0.6000000238418579,
+   "Bonegrave": 0.5
+  }
  },
  {
   "id": "pendralin",
@@ -263,7 +435,16 @@
   "description": "Larval form of a Pendra that hunts smaller creatures beneath the water before it is large enough to emerge.",
   "hint": "In vibrant moss, far from these waters.",
   "color": "#cdfca5",
-  "icon": "fish/pendralin.png"
+  "icon": "fish/pendralin.png",
+  "rooms": {
+   "Bonegrave": 1.0,
+   "Tut_02": 1.0,
+   "Weave_11": 1.0,
+   "Weave_03": 0.800000011920929,
+   "Weave_07": 0.800000011920929,
+   "Arborium_09": 0.5,
+   "Crawl_02": 0.30000001192092896
+  }
  },
  {
   "id": "chask",
@@ -275,7 +456,32 @@
   "description": "Bone-plated bug found slowly wriggling through Pharloom’s lowlands. Supposedly descended from ancient gargantuans.",
   "hint": "Beneath the bone, in lava lakes.",
   "color": "#b9b9b9",
-  "icon": "fish/chask.png"
+  "icon": "fish/chask.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Weave_08": 1.0,
+   "Bone_09": 0.800000011920929,
+   "Crawl_02": 0.800000011920929,
+   "Dock_16": 0.800000011920929,
+   "Bone_02": 0.4000000059604645,
+   "Bone_16": 0.4000000059604645,
+   "Bone_East_02": 0.4000000059604645,
+   "Bone_East_02b": 0.4000000059604645,
+   "Bone_East_07": 0.4000000059604645,
+   "Bonegrave": 0.30000001192092896,
+   "Tut_02": 0.30000001192092896,
+   "Weave_05b": 0.30000001192092896,
+   "Weave_11": 0.30000001192092896,
+   "Bone_East_08": 0,
+   "Bone_East_09": 0,
+   "Bone_East_14": 0,
+   "Bone_East_14b": 0
+  }
  },
  {
   "id": "marrowmunda",
@@ -286,7 +492,22 @@
   "description": "Basic boney bug that drifts within lava flows.",
   "hint": "Beneath the bone, in lava lakes.",
   "color": "#b9b9b9",
-  "icon": "fish/marrowmunda.png"
+  "icon": "fish/marrowmunda.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Weave_08": 1.0,
+   "Bone_02": 0.800000011920929,
+   "Bone_16": 0.800000011920929,
+   "Bone_09": 0.4000000059604645,
+   "Dock_16": 0.4000000059604645,
+   "Bone_East_01": 0.30000001192092896,
+   "Bone_East_12": 0.30000001192092896
+  }
  },
  {
   "id": "borne",
@@ -297,7 +518,23 @@
   "description": "Hardy bug that spends most of its life buried in rock, occasionally venturing out to hunt or breed.",
   "hint": "Beneath the bone, in lava lakes.",
   "color": "#b9b9b9",
-  "icon": "fish/borne.png"
+  "icon": "fish/borne.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Weave_08": 1.0,
+   "Bone_09": 0.800000011920929,
+   "Dock_16": 0.800000011920929,
+   "Bone_02": 0.5,
+   "Bone_16": 0.5,
+   "Bone_East_01": 0.30000001192092896,
+   "Bone_East_12": 0.30000001192092896,
+   "Weave_05b": 0.30000001192092896
+  }
  },
  {
   "id": "chuttle",
@@ -308,7 +545,40 @@
   "description": "Mineral-eating bug found in magma pools.",
   "hint": "Beneath the bone, in lava lakes.",
   "color": "#b9b9b9",
-  "icon": "fish/chuttle.png"
+  "icon": "fish/chuttle.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Weave_08": 1.0,
+   "Dock_02": 0.800000011920929,
+   "Dock_02b": 0.800000011920929,
+   "Dock_03c": 0.800000011920929,
+   "Dock_04": 0.800000011920929,
+   "Room_Forge": 0.800000011920929,
+   "Abyss_09": 0.5,
+   "Bone_East_01": 0.5,
+   "Bone_East_02": 0.5,
+   "Bone_East_02b": 0.5,
+   "Bone_East_07": 0.5,
+   "Bone_East_12": 0.5,
+   "Dock_11": 0.5,
+   "Dock_12": 0.5,
+   "Dock_13": 0.5,
+   "Dock_15": 0.5,
+   "Weave_05b": 0.5,
+   "Bone_09": 0.30000001192092896,
+   "Dock_16": 0.30000001192092896,
+   "Bone_East_08": 0.20000000298023224,
+   "Bone_East_09": 0.20000000298023224,
+   "Bone_East_14": 0.20000000298023224,
+   "Bone_East_14b": 0.20000000298023224,
+   "Bone_02": 0.10000000149011612,
+   "Bone_16": 0.10000000149011612
+  }
  },
  {
   "id": "gem-chuttle",
@@ -319,7 +589,27 @@
   "description": "Hard-shelled magma dweller that hunts for and feeds on glittering stones.",
   "hint": "Near steel structures, built to mine blazing stone.",
   "color": "#d49149",
-  "icon": "fish/gem-chuttle.png"
+  "icon": "fish/gem-chuttle.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Abyss_09": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Dock_11": 1.0,
+   "Dock_12": 1.0,
+   "Dock_13": 1.0,
+   "Dock_15": 1.0,
+   "Weave_08": 1.0,
+   "Dock_02": 0.5,
+   "Dock_02b": 0.5,
+   "Dock_03c": 0.5,
+   "Dock_04": 0.5,
+   "Room_Forge": 0.5,
+   "Weave_05b": 0.10000000149011612
+  }
  },
  {
   "id": "lavaslig",
@@ -330,7 +620,31 @@
   "description": "Infant form of a Lavalug. Scavenges for food around the shores of magma pools.",
   "hint": "Near steel structures, built to mine blazing stone.",
   "color": "#d49149",
-  "icon": "fish/lavaslig.png"
+  "icon": "fish/lavaslig.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Abyss_09": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_02": 1.0,
+   "Dock_02b": 1.0,
+   "Dock_03c": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_04": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Dock_11": 1.0,
+   "Dock_12": 1.0,
+   "Dock_13": 1.0,
+   "Dock_15": 1.0,
+   "Room_Forge": 1.0,
+   "Weave_08": 1.0,
+   "Bone_East_01": 0.800000011920929,
+   "Bone_East_12": 0.800000011920929,
+   "Bone_East_02": 0.20000000298023224,
+   "Bone_East_02b": 0.20000000298023224,
+   "Bone_East_07": 0.20000000298023224
+  }
  },
  {
   "id": "skurklin",
@@ -341,7 +655,23 @@
   "description": "Round, hard-plated creature that nestles in the kingdom’s super-heated depths.",
   "hint": "Across cindered fields at Pharloom’s base.",
   "color": "#9dab57",
-  "icon": "fish/skurklin.png"
+  "icon": "fish/skurklin.png",
+  "rooms": {
+   "Abyss_03": 1.0,
+   "Bone_East_08": 1.0,
+   "Bone_East_09": 1.0,
+   "Bone_East_14": 1.0,
+   "Bone_East_14b": 1.0,
+   "Bone_East_LavaChallenge": 1.0,
+   "Dock_03d": 1.0,
+   "Dock_05": 1.0,
+   "Dock_08": 1.0,
+   "Dock_09": 1.0,
+   "Weave_08": 1.0,
+   "Bone_East_02": 0.5,
+   "Bone_East_02b": 0.5,
+   "Bone_East_07": 0.5
+  }
  },
  {
   "id": "salornia",
@@ -352,7 +682,10 @@
   "description": "Nimble aquatic bug. Prized as a delicacy and for the supposed medicinal qualities of its long fins.",
   "hint": "Through sparkling waters in the bones of an ancient beast.",
   "color": "#9dab57",
-  "icon": "fish/salornia.png"
+  "icon": "fish/salornia.png",
+  "rooms": {
+   "Sprintmaster_Cave": 1.0
+  }
  },
  {
   "id": "greyleaf",
@@ -363,7 +696,19 @@
   "description": "Camouflaged bug that hides itself from predators amongst fallen leaves.",
   "hint": "Upon the moors, in still, dark pools.",
   "color": "#aeebe7",
-  "icon": "fish/greyleaf.png"
+  "icon": "fish/greyleaf.png",
+  "rooms": {
+   "Greymoor_03": 1.0,
+   "Greymoor_12": 1.0,
+   "Greymoor_13": 1.0,
+   "Greymoor_24": 1.0,
+   "Greymoor_08": 0.800000011920929,
+   "Greymoor_16": 0.800000011920929,
+   "Greymoor_21": 0.800000011920929,
+   "Greymoor_15": 0.5,
+   "Greymoor_15b": 0.5,
+   "Wisp_02": 0.20000000298023224
+  }
  },
  {
   "id": "raggle",
@@ -374,7 +719,19 @@
   "description": "Simple lake-dwelling bug that disguises itself as discarded rag.",
   "hint": "Upon the moors, in still, dark pools.",
   "color": "#aeebe7",
-  "icon": "fish/raggle.png"
+  "icon": "fish/raggle.png",
+  "rooms": {
+   "Greymoor_03": 1.0,
+   "Greymoor_08": 1.0,
+   "Greymoor_12": 1.0,
+   "Greymoor_13": 1.0,
+   "Greymoor_16": 1.0,
+   "Greymoor_21": 1.0,
+   "Greymoor_24": 1.0,
+   "Greymoor_15": 0.5,
+   "Greymoor_15b": 0.5,
+   "Room_CrowCourt_02": 0.5
+  }
  },
  {
   "id": "squarb",
@@ -385,7 +742,15 @@
   "description": "Bulky, voracious predator found in Pharloom’s midlands. Emits a haunting cry when outside of water.",
   "hint": "Upon the moors, in still, dark pools.",
   "color": "#aeebe7",
-  "icon": "fish/squarb.png"
+  "icon": "fish/squarb.png",
+  "rooms": {
+   "Greymoor_15": 1.0,
+   "Greymoor_15b": 1.0,
+   "Room_CrowCourt_02": 1.0,
+   "Greymoor_08": 0.10000000149011612,
+   "Greymoor_16": 0.10000000149011612,
+   "Greymoor_21": 0.10000000149011612
+  }
  },
  {
   "id": "ooglig",
@@ -396,7 +761,10 @@
   "description": "Toxic-skinned hopping bug. Considered a harbinger of ill fortune.",
   "hint": "Above the grey plains, in a grove grown thick.",
   "color": "#68c07d",
-  "icon": "fish/ooglig.png"
+  "icon": "fish/ooglig.png",
+  "rooms": {
+   "Wisp_02": 1.0
+  }
  },
  {
   "id": "pondpollo",
@@ -407,7 +775,15 @@
   "description": "Larval form of a Pond Skipper. Relies on its parents for food.",
   "hint": "It hides within the tangled wood.",
   "color": "#d6e082",
-  "icon": "fish/pondpollo.png"
+  "icon": "fish/pondpollo.png",
+  "rooms": {
+   "Shellwood_01": 1.0,
+   "Shellwood_02": 1.0,
+   "Shellwood_04b": 1.0,
+   "Shellwood_16": 1.0,
+   "Shellwood_25": 1.0,
+   "Arborium_05": 0.800000011920929
+  }
  },
  {
   "id": "splinterswim",
@@ -418,7 +794,22 @@
   "description": "Brittle lake-dweller that has adapted to disguise itself as a fallen twig.",
   "hint": "It hides within the tangled wood.",
   "color": "#d6e082",
-  "icon": "fish/splinterswim.png"
+  "icon": "fish/splinterswim.png",
+  "rooms": {
+   "Shellwood_11": 1.0,
+   "Shellwood_13": 1.0,
+   "Shellwood_14": 1.0,
+   "Shellwood_18": 1.0,
+   "Shellwood_19": 1.0,
+   "Shellwood_20": 1.0,
+   "Shellwood_25": 1.0,
+   "Shellwood_26": 1.0,
+   "Arborium_05": 0.5,
+   "Shellwood_01": 0.20000000298023224,
+   "Shellwood_02": 0.20000000298023224,
+   "Shellwood_04b": 0.20000000298023224,
+   "Shellwood_16": 0.20000000298023224
+  }
  },
  {
   "id": "mandara",
@@ -429,7 +820,20 @@
   "description": "Graceful lake-dwelling bug that darts quickly through the waters using its wide fins.",
   "hint": "It hides within the tangled wood.",
   "color": "#d6e082",
-  "icon": "fish/mandara.png"
+  "icon": "fish/mandara.png",
+  "rooms": {
+   "Shellwood_11": 1.0,
+   "Shellwood_13": 1.0,
+   "Shellwood_14": 1.0,
+   "Shellwood_18": 1.0,
+   "Shellwood_19": 1.0,
+   "Shellwood_20": 1.0,
+   "Shellwood_26": 1.0,
+   "Shellwood_01": 0.5,
+   "Shellwood_02": 0.5,
+   "Shellwood_04b": 0.5,
+   "Shellwood_16": 0.5
+  }
  },
  {
   "id": "servitor-lis",
@@ -440,7 +844,12 @@
   "description": "Aquatic servant of the Weavers, tasked with searching and purifying natural sources of water.",
   "hint": "Beside the moss, in a shrine of spiders.",
   "color": "#99a1d9",
-  "icon": "fish/servitor-lis.png"
+  "icon": "fish/servitor-lis.png",
+  "rooms": {
+   "Shadow_Weavehome": 1.0,
+   "Weave_03": 1.0,
+   "Weave_07": 1.0
+  }
  },
  {
   "id": "gildspindle",
@@ -451,7 +860,14 @@
   "description": "Domesticated descendant of an ocean-dwelling bug, bred for its gilded scales.",
   "hint": "Atop the grand citadel, in waters flowing fast.",
   "color": "#fbdf67",
-  "icon": "fish/gildspindle.png"
+  "icon": "fish/gildspindle.png",
+  "rooms": {
+   "Hang_02": 1.0,
+   "Hang_03": 1.0,
+   "Hang_09": 1.0,
+   "Hang_10": 1.0,
+   "Hang_13": 1.0
+  }
  },
  {
   "id": "engel",
@@ -462,7 +878,14 @@
   "description": "Fine-winged swimmer with a gleaming coat. Its beauty is prized by bugs of refinement.",
   "hint": "Atop the grand citadel, in waters flowing fast.",
   "color": "#fbdf67",
-  "icon": "fish/engel.png"
+  "icon": "fish/engel.png",
+  "rooms": {
+   "Hang_09": 0.800000011920929,
+   "Hang_13": 0.800000011920929,
+   "Hang_02": 0.30000001192092896,
+   "Hang_03": 0.30000001192092896,
+   "Hang_10": 0.30000001192092896
+  }
  },
  {
   "id": "smelg",
@@ -473,7 +896,13 @@
   "description": "Magma-dwelling crustacean. Leeches metals from its surroundings to fortify its shell.",
   "hint": "In smelting pools buried below the gilded capital.",
   "color": "#d4d4d4",
-  "icon": "fish/smelg.png"
+  "icon": "fish/smelg.png",
+  "rooms": {
+   "Under_18": 1.0,
+   "Under_13": 0.5,
+   "Under_19": 0.5,
+   "Under_19b": 0.5
+  }
  },
  {
   "id": "shardfin",
@@ -485,7 +914,17 @@
   "description": "Armoured aquatic creature. Born soft-skinned and vulnerable, it girds itself in the fallen shell parts of other beasts before venturing into the magma.",
   "hint": "In smelting pools buried below the gilded capital.",
   "color": "#d4d4d4",
-  "icon": "fish/shardfin.png"
+  "icon": "fish/shardfin.png",
+  "rooms": {
+   "Bone_East_08": 1.0,
+   "Bone_East_09": 1.0,
+   "Bone_East_14": 1.0,
+   "Bone_East_14b": 1.0,
+   "Under_18": 1.0,
+   "Under_13": 0.5,
+   "Under_19": 0.5,
+   "Under_19b": 0.5
+  }
  },
  {
   "id": "crust-urchin",
@@ -496,7 +935,12 @@
   "description": "Spine-coated crustbug. Roams and rolls along riverbeds until it finds a place to settle and grow its shell.",
   "hint": "In the fortress prison, where crust meets stone.",
   "color": "#e1ebfc",
-  "icon": "fish/crust-urchin.png"
+  "icon": "fish/crust-urchin.png",
+  "rooms": {
+   "Slab_03": 1.0,
+   "Slab_07": 1.0,
+   "Slab_12": 1.0
+  }
  },
  {
   "id": "okara-kara",
@@ -507,7 +951,14 @@
   "description": "Crystal-shelled swimmer that flourishes in the kingdom’s coldest waters.",
   "hint": "Search inside the frosted peak.",
   "color": "#89b5fc",
-  "icon": "fish/okara-kara.png"
+  "icon": "fish/okara-kara.png",
+  "rooms": {
+   "Peak_02": 1.0,
+   "Peak_04": 0.800000011920929,
+   "Peak_05c": 0.800000011920929,
+   "Peak_05e": 0.800000011920929,
+   "Peak_06": 0.5
+  }
  },
  {
   "id": "mneminite",
@@ -518,7 +969,14 @@
   "description": "Crystalline lifeform found growing from the stone in cold waters.",
   "hint": "Search inside the frosted peak.",
   "color": "#89b5fc",
-  "icon": "fish/mneminite.png"
+  "icon": "fish/mneminite.png",
+  "rooms": {
+   "Peak_05e": 1.0,
+   "Peak_04": 0.5,
+   "Peak_05c": 0.5,
+   "Peak_06": 0.5,
+   "Peak_02": 0.20000000298023224
+  }
  },
  {
   "id": "mnemonodite",
@@ -529,7 +987,11 @@
   "description": "Large crystalline lifeform found growing from the stone in cold waters. What it feeds on is unknown.",
   "hint": "Search inside the frosted peak.",
   "color": "#89b5fc",
-  "icon": "fish/mnemonodite.png"
+  "icon": "fish/mnemonodite.png",
+  "rooms": {
+   "Peak_06": 1.0,
+   "Peak_05e": 0.25
+  }
  },
  {
   "id": "scutter",
@@ -540,7 +1002,42 @@
   "description": "Common scuttling bug found on the floors of lakes and ponds.",
   "hint": "Cast beside the many cages.",
   "color": "#e6ab90",
-  "icon": "fish/scutter.png"
+  "icon": "fish/scutter.png",
+  "rooms": {
+   "Wisp_02": 0.800000011920929,
+   "Shellwood_25": 0.5,
+   "Slab_03": 0.5,
+   "Slab_07": 0.5,
+   "Slab_12": 0.5,
+   "Weave_11": 0.5,
+   "Arborium_05": 0.4000000059604645,
+   "Greymoor_03": 0.30000001192092896,
+   "Greymoor_12": 0.30000001192092896,
+   "Greymoor_13": 0.30000001192092896,
+   "Greymoor_24": 0.30000001192092896,
+   "Shellwood_11": 0.30000001192092896,
+   "Shellwood_13": 0.30000001192092896,
+   "Shellwood_14": 0.30000001192092896,
+   "Shellwood_18": 0.30000001192092896,
+   "Shellwood_19": 0.30000001192092896,
+   "Shellwood_20": 0.30000001192092896,
+   "Shellwood_26": 0.30000001192092896,
+   "Dust_02": 0.20000000298023224,
+   "Dust_11": 0.20000000298023224,
+   "Dust_Barb": 0.20000000298023224,
+   "Greymoor_08": 0.20000000298023224,
+   "Greymoor_16": 0.20000000298023224,
+   "Greymoor_21": 0.20000000298023224,
+   "Shellwood_01": 0.20000000298023224,
+   "Shellwood_02": 0.20000000298023224,
+   "Shellwood_04b": 0.20000000298023224,
+   "Shellwood_16": 0.20000000298023224,
+   "Dust_04": 0.10000000149011612,
+   "Dust_05": 0.10000000149011612,
+   "Dust_06": 0.10000000149011612,
+   "Dust_10": 0.10000000149011612,
+   "Wisp_07": 0.10000000149011612
+  }
  },
  {
   "id": "mucklip",
@@ -552,7 +1049,28 @@
   "description": "Descendant of an ocean-dwelling bug. It has developed a resemblance to Muckmaggots as a form of protection.",
   "hint": "Cast beside the many cages.",
   "color": "#e6ab90",
-  "icon": "fish/mucklip.png"
+  "icon": "fish/mucklip.png",
+  "rooms": {
+   "Dust_02": 1.0,
+   "Dust_11": 1.0,
+   "Dust_Barb": 1.0,
+   "Dust_04": 0.800000011920929,
+   "Dust_05": 0.800000011920929,
+   "Dust_06": 0.800000011920929,
+   "Dust_10": 0.800000011920929,
+   "Wisp_07": 0.800000011920929,
+   "Bay_04": 0.30000001192092896,
+   "Dust_09": 0.30000001192092896,
+   "Shadow_02": 0.30000001192092896,
+   "Shadow_03": 0.30000001192092896,
+   "Shadow_04": 0.30000001192092896,
+   "Shadow_04b": 0.30000001192092896,
+   "Shadow_05": 0.30000001192092896,
+   "Shadow_09": 0.30000001192092896,
+   "Shadow_20": 0.30000001192092896,
+   "Shadow_21": 0.30000001192092896,
+   "Shadow_28": 0.30000001192092896
+  }
  },
  {
   "id": "squittle",
@@ -563,7 +1081,33 @@
   "description": "Larval form of a Swamp Squit. Most often found near the water’s surface due to its buoyancy.",
   "hint": "In waters choked by maggots and muck.",
   "color": "#dffc8a",
-  "icon": "fish/squittle.png"
+  "icon": "fish/squittle.png",
+  "rooms": {
+   "Bay_04": 1.0,
+   "Dust_09": 1.0,
+   "Shadow_01": 1.0,
+   "Shadow_02": 1.0,
+   "Shadow_03": 1.0,
+   "Shadow_04": 1.0,
+   "Shadow_04b": 1.0,
+   "Shadow_05": 1.0,
+   "Shadow_09": 1.0,
+   "Shadow_10": 1.0,
+   "Shadow_12": 1.0,
+   "Shadow_15": 1.0,
+   "Shadow_16": 1.0,
+   "Shadow_18": 1.0,
+   "Shadow_19": 1.0,
+   "Shadow_20": 1.0,
+   "Shadow_21": 1.0,
+   "Shadow_22": 1.0,
+   "Shadow_28": 1.0,
+   "Shadow_Weavehome": 0.800000011920929,
+   "Bay_06": 0.30000001192092896,
+   "Shadow_08": 0.30000001192092896,
+   "Shadow_11": 0.30000001192092896,
+   "Shadow_27": 0.30000001192092896
+  }
  },
  {
   "id": "morg",
@@ -574,7 +1118,47 @@
   "description": "Scum-eating bottom feeder of fetid waters.",
   "hint": "In waters choked by maggots and muck.",
   "color": "#dffc8a",
-  "icon": "fish/morg.png"
+  "icon": "fish/morg.png",
+  "rooms": {
+   "Dust_04": 1.0,
+   "Dust_05": 1.0,
+   "Dust_06": 1.0,
+   "Dust_10": 1.0,
+   "Wisp_07": 1.0,
+   "Dust_02": 0.6000000238418579,
+   "Dust_11": 0.6000000238418579,
+   "Dust_Barb": 0.6000000238418579,
+   "Bay_04": 0.5,
+   "Bay_06": 0.5,
+   "Dust_09": 0.5,
+   "Shadow_01": 0.5,
+   "Shadow_02": 0.5,
+   "Shadow_03": 0.5,
+   "Shadow_04": 0.5,
+   "Shadow_04b": 0.5,
+   "Shadow_05": 0.5,
+   "Shadow_08": 0.5,
+   "Shadow_09": 0.5,
+   "Shadow_10": 0.5,
+   "Shadow_11": 0.5,
+   "Shadow_12": 0.5,
+   "Shadow_15": 0.5,
+   "Shadow_16": 0.5,
+   "Shadow_18": 0.5,
+   "Shadow_19": 0.5,
+   "Shadow_20": 0.5,
+   "Shadow_21": 0.5,
+   "Shadow_22": 0.5,
+   "Shadow_27": 0.5,
+   "Shadow_28": 0.5,
+   "Shadow_Weavehome": 0.5,
+   "Aqueduct_01": 0.30000001192092896,
+   "Aqueduct_03": 0.30000001192092896,
+   "Aqueduct_04": 0.30000001192092896,
+   "Aqueduct_05": 0.30000001192092896,
+   "Aqueduct_06": 0.30000001192092896,
+   "Aqueduct_08": 0.30000001192092896
+  }
  },
  {
   "id": "scradlug",
@@ -585,7 +1169,14 @@
   "description": "Younger form of a Slubberlug. Uses its newly-developed jaws to snap at anything it encounters.",
   "hint": "In waters choked by maggots and muck.",
   "color": "#dffc8a",
-  "icon": "fish/scradlug.png"
+  "icon": "fish/scradlug.png",
+  "rooms": {
+   "Shadow_13": 1.0,
+   "Bay_06": 0.6000000238418579,
+   "Shadow_08": 0.6000000238418579,
+   "Shadow_11": 0.6000000238418579,
+   "Shadow_27": 0.6000000238418579
+  }
  },
  {
   "id": "golsac",
@@ -596,7 +1187,34 @@
   "description": "Cumbersome aquatic creature, resplendent in a gilded shell.",
   "hint": "In waters choked by maggots and muck.",
   "color": "#dffc8a",
-  "icon": "fish/golsac.png"
+  "icon": "fish/golsac.png",
+  "rooms": {
+   "Shadow_01": 0.4000000059604645,
+   "Shadow_10": 0.4000000059604645,
+   "Shadow_12": 0.4000000059604645,
+   "Shadow_15": 0.4000000059604645,
+   "Shadow_16": 0.4000000059604645,
+   "Shadow_18": 0.4000000059604645,
+   "Shadow_19": 0.4000000059604645,
+   "Shadow_22": 0.4000000059604645,
+   "Aqueduct_03": 0.20000000298023224,
+   "Aqueduct_04": 0.20000000298023224,
+   "Aqueduct_08": 0.20000000298023224,
+   "Aqueduct_01": 0.10000000149011612,
+   "Aqueduct_05": 0.10000000149011612,
+   "Aqueduct_06": 0.10000000149011612,
+   "Bay_04": 0.05000000074505806,
+   "Dust_09": 0.05000000074505806,
+   "Shadow_02": 0.05000000074505806,
+   "Shadow_03": 0.05000000074505806,
+   "Shadow_04": 0.05000000074505806,
+   "Shadow_04b": 0.05000000074505806,
+   "Shadow_05": 0.05000000074505806,
+   "Shadow_09": 0.05000000074505806,
+   "Shadow_20": 0.05000000074505806,
+   "Shadow_21": 0.05000000074505806,
+   "Shadow_28": 0.05000000074505806
+  }
  },
  {
   "id": "spit-squittle",
@@ -607,7 +1225,15 @@
   "description": "Larval form of a Spit Squit, found in stagnant and swampy waters.",
   "hint": "Within once flowing waters turned sick and stagnant.",
   "color": "#7eadc5",
-  "icon": "fish/spit-squittle.png"
+  "icon": "fish/spit-squittle.png",
+  "rooms": {
+   "Aqueduct_01": 1.0,
+   "Aqueduct_05": 1.0,
+   "Aqueduct_06": 1.0,
+   "Aqueduct_03": 0.800000011920929,
+   "Aqueduct_04": 0.800000011920929,
+   "Aqueduct_08": 0.800000011920929
+  }
  },
  {
   "id": "gorrag",
@@ -618,7 +1244,15 @@
   "description": "Sightless bug that detects prey with its sensitive whiskers.",
   "hint": "Within once flowing waters turned sick and stagnant.",
   "color": "#7eadc5",
-  "icon": "fish/gorrag.png"
+  "icon": "fish/gorrag.png",
+  "rooms": {
+   "Aqueduct_01": 0.6000000238418579,
+   "Aqueduct_05": 0.6000000238418579,
+   "Aqueduct_06": 0.6000000238418579,
+   "Aqueduct_03": 0.5,
+   "Aqueduct_04": 0.5,
+   "Aqueduct_08": 0.5
+  }
  },
  {
   "id": "whitewing",
@@ -630,7 +1264,13 @@
   "description": "Pale-winged aquatic bug that favours clean water.",
   "hint": "Swimming shallow in the purest, palest waters.",
   "color": "#a5ddf8",
-  "icon": "fish/whitewing.png"
+  "icon": "fish/whitewing.png",
+  "rooms": {
+   "Bay_05": 1.0,
+   "Shadow_24": 0.6000000238418579,
+   "Aqueduct_05": 0.5,
+   "Sprintmaster_Cave": 0.5
+  }
  },
  {
   "id": "fleur",
@@ -642,7 +1282,11 @@
   "description": "Lithe and graceful swimmer, found only in the purest of waters.",
   "hint": "Swimming shallow in the purest, palest waters.",
   "color": "#a5ddf8",
-  "icon": "fish/fleur.png"
+  "icon": "fish/fleur.png",
+  "rooms": {
+   "Aqueduct_05": 1.0,
+   "Bay_05": 0.5
+  }
  },
  {
   "id": "floonid",
@@ -654,7 +1298,12 @@
   "description": "Predatory bug that sucks the innards from smaller creatures until only their shell is left.",
   "hint": "Swimming shallow in the purest, palest waters.",
   "color": "#a5ddf8",
-  "icon": "fish/floonid.png"
+  "icon": "fish/floonid.png",
+  "rooms": {
+   "Bay_05": 0.800000011920929,
+   "Shadow_24": 0.6000000238418579,
+   "Aqueduct_05": 0.5
+  }
  },
  {
   "id": "greenleaf",
@@ -666,6 +1315,9 @@
   "description": "Pond-dwelling bug that resembles fallen leaves to avoid predators.",
   "hint": "Once alive in green caves lost to time. Could it still exist?",
   "color": "#7fe69f",
-  "icon": "fish/greenleaf.png"
+  "icon": "fish/greenleaf.png",
+  "rooms": {
+   "Arborium_09": 1.0
+  }
  }
 ]
