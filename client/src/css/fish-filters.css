@@ -1,17 +1,19 @@
 .fish-filters { @apply flex flex-col gap-4; }
 .fish-filters__field { @apply flex flex-col gap-1; }
-.fish-filters__label { @apply text-sm text-foam; }
-.fish-filters__input { @apply h-10 w-full rounded border border-kelp bg-tide px-2 py-1.5 text-silk placeholder:text-foam/70; }
+.fish-filters__label { @apply text-sm text-mute; }
+/* The search box's clear button is drawn blue by Chrome; grey it to match. */
+.fish-filters__input::-webkit-search-cancel-button { filter: grayscale(1) brightness(1.6); }
+.fish-filters__input { @apply h-10 w-full border border-rule bg-void px-2 py-1.5 text-paper placeholder:text-mute hover:border-paper focus:border-paper focus:outline-none; }
 
-.fish-filters__status { @apply flex h-10 self-start rounded border border-kelp overflow-hidden; }
-.fish-filters__chip { @apply flex items-center h-full px-3 cursor-pointer text-foam; }
-.fish-filters__chip + .fish-filters__chip { @apply border-l border-kelp; }
-.fish-filters__chip:has(input:checked) { @apply bg-silk text-abyss; }
-.fish-filters__chip:has(input:focus-visible) { @apply outline-2 -outline-offset-4 outline-hornet; }
+.fish-filters__status { @apply flex h-10 self-start border border-rule overflow-hidden; }
+.fish-filters__chip { @apply flex items-center h-full px-3 cursor-pointer text-mute; }
+.fish-filters__chip + .fish-filters__chip { @apply border-l border-rule; }
+.fish-filters__chip:has(input:checked) { @apply bg-paper text-void; }
+.fish-filters__chip:has(input:focus-visible) { @apply outline-2 -outline-offset-4 outline-paper; }
 
 /* Doubles as the color key for the rings and as the region filter. */
 .fish-filters__regions { @apply flex flex-wrap gap-x-1 gap-y-1; }
 .fish-filters__regions > legend { @apply mb-1; }
-.fish-filters__region { @apply flex items-center gap-1.5 rounded border border-transparent px-2 py-0.5 text-sm text-foam cursor-pointer hover:text-silk; }
-.fish-filters__region.-active { @apply border-silk text-silk; }
+.fish-filters__region { @apply flex items-center gap-1.5 border border-transparent px-2 py-0.5 text-sm text-mute cursor-pointer hover:text-paper; }
+.fish-filters__region.-active { @apply border-paper text-paper; }
 .fish-filters__swatch { @apply size-3 rounded-full border-[3px]; border-color: color-mix(in srgb, var(--region) 78%, black); }

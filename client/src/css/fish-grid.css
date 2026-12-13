@@ -1,35 +1,38 @@
 /* Mirrors Scratch's board: a bare 4-column grid, uncaught fish as a ring in their area's color, caught fish as the fish. */
 .fish-grid { @apply grid grid-cols-4 self-start; width: min(100%, 22rem); }
 
-.fish-slot { @apply relative grid place-items-center aspect-square cursor-pointer; transition: opacity 150ms; }
-.fish-slot.-dim { @apply opacity-20; }
+.fish-slot { @apply relative grid place-items-center aspect-square cursor-pointer; }
+.fish-slot__ring, .fish-slot__icon { transition: opacity 150ms; }
+/* Dim the fish, not the slot: the tooltip lives inside the slot and must stay readable. */
+.fish-slot.-dim > .fish-slot__ring, .fish-slot.-dim > .fish-slot__icon { @apply opacity-20; }
 .fish-slot:focus-visible { outline: none; }
 
 /* The game's white corner brackets around the selected slot. */
-.fish-slot::before, .fish-slot::after { content: ""; @apply absolute size-4 border-silk opacity-0; }
+.fish-slot::before, .fish-slot::after { content: ""; @apply absolute size-4 border-paper opacity-0; }
 .fish-slot::before { @apply top-1 left-1 border-t-2 border-l-2; }
 .fish-slot::after { @apply right-1 bottom-1 border-r-2 border-b-2; }
 .fish-slot:hover::before, .fish-slot:hover::after,
-.fish-slot:focus-visible::before, .fish-slot:focus-visible::after { @apply opacity-100; }
+.fish-slot:focus-visible::before, .fish-slot:focus-visible::after,
+.fish-slot.-selected::before, .fish-slot.-selected::after { @apply opacity-100; }
 
 /* The game tints the ring with the region's hintColor but draws it darker; ~78% matches the screenshot samples. */
 .fish-slot__ring { @apply size-6 rounded-full border-4; border-color: color-mix(in srgb, var(--region) 78%, black); }
 .fish-slot__icon { @apply size-16 object-contain; }
-.fish-slot__icon.-placeholder { @apply size-14 grid place-items-center rounded-full border-2 border-silk font-display text-2xl text-silk; background: var(--region); text-shadow: 1px 0 #2a2a2a, -1px 0 #2a2a2a, 0 1px #2a2a2a, 0 -1px #2a2a2a, 0 1px 4px #2a2a2a; }
+.fish-slot__icon.-placeholder { @apply size-14 grid place-items-center rounded-full border-2 border-paper font-display text-2xl text-paper; background: var(--region); text-shadow: 1px 0 #2a2a2a, -1px 0 #2a2a2a, 0 1px #2a2a2a, 0 -1px #2a2a2a, 0 1px 4px #2a2a2a; }
 
 /* Tooltip opens toward the middle of the grid so the outer columns don't push it off-screen. */
-.fish-slot__tip { @apply absolute top-full left-0 z-10 hidden w-64 flex-col gap-1 rounded-md border border-kelp bg-abyss p-3 text-left text-sm text-foam shadow-lg; }
+.fish-slot__tip { @apply absolute top-full left-0 z-10 hidden w-64 flex-col gap-1 border border-paper/50 bg-void p-3 text-left text-sm text-mute shadow-lg; }
 .fish-slot:nth-child(4n+3) .fish-slot__tip, .fish-slot:nth-child(4n) .fish-slot__tip { @apply left-auto right-0; }
 .fish-slot:hover .fish-slot__tip, .fish-slot:focus-visible .fish-slot__tip { @apply flex; }
-.fish-slot__name { @apply font-display text-xl text-silk; }
-.fish-slot__region { @apply flex items-center gap-1.5 text-silk; }
+.fish-slot__name { @apply font-display text-lg text-paper tracking-wide; }
+.fish-slot__region { @apply flex items-center gap-1.5 text-paper; }
 .fish-slot__region::before { content: ""; @apply size-2.5 rounded-full border-2; border-color: color-mix(in srgb, var(--region) 78%, black); }
 .fish-slot__lure.-lava { @apply text-lava; }
 .fish-slot__lure.-lifeblood { @apply text-lifeblood; }
-.fish-slot__lore { @apply whitespace-pre-line italic text-foam; }
+.fish-slot__lore { @apply whitespace-pre-line italic text-mute; }
 .fish-slot__note { @apply italic; }
-.fish-slot__state { @apply pt-1 text-xs text-foam/80; }
+.fish-slot__state { @apply pt-1 text-xs text-mute; }
 
 @media (prefers-reduced-motion: reduce) {
-  .fish-slot { transition: none; }
+  .fish-slot__ring, .fish-slot__icon { transition: none; }
 }

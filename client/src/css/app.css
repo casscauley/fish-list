@@ -4,35 +4,36 @@
 @import "./fish-grid.css";
 @import "./progress-transfer.css";
 
-/* Palette: Pharloom's sea at night, Hornet's red for anything caught. */
+/* Palette: the game's menus, white on black with thin white rules and no filled panels. Color is kept for what
+   carries meaning: fish rings (fish.color), the lava and lifeblood lures, and red for destructive buttons. */
 @theme {
-  --color-abyss: #0e2230;
-  --color-tide: #173447;
-  --color-kelp: #2f5a6e;
-  --color-silk: #ebe4d2;
-  --color-foam: #a3b8c0;
+  --color-void: #000;
+  --color-paper: #fff;
+  --color-mute: #9a9a9a;
+  --color-rule: rgb(255 255 255 / 0.25);
   --color-hornet: #c0353a;
   --color-lava: #e8843a;
   --color-lifeblood: #63d4e6;
-  --font-display: "IM Fell English", Georgia, serif;
+  /* Cinzel stands in for the Trajan-style capitals of the game's menus */
+  --font-display: "Cinzel", Georgia, serif;
   --font-sans: "Alegreya Sans", system-ui, sans-serif;
 }
 
-html { @apply bg-abyss text-silk font-sans; font-size: 17px; }
-a { @apply underline decoration-kelp underline-offset-2 hover:decoration-silk; }
-:focus-visible { @apply outline-2 outline-offset-2 outline-silk; }
+html { @apply bg-void text-paper font-sans; font-size: 17px; color-scheme: dark; }
+a { @apply underline decoration-rule underline-offset-2 hover:decoration-paper; }
+:focus-visible { @apply outline-2 outline-offset-2 outline-paper; }
 
 .ww-page { @apply mx-auto max-w-4xl px-4 py-8 flex flex-col gap-8; }
 .ww-page.-embed { @apply py-4 gap-6; }
 
 .ww-header { @apply flex flex-col gap-2 max-w-[60ch]; }
-.ww-header__title { @apply font-display text-6xl leading-none; letter-spacing: 0.01em; }
-.ww-header__lede { @apply text-foam text-lg; }
+.ww-header__title { @apply font-display text-5xl leading-none; letter-spacing: 0.06em; }
+.ww-header__lede { @apply text-mute text-lg; }
 
 .ww-layout { @apply flex flex-col items-start gap-8 md:flex-row; }
 .ww-layout__side { @apply flex flex-col gap-6 w-full md:flex-1 md:max-w-md; }
 
-.ww-button { @apply rounded border border-kelp px-3 py-1.5 bg-tide hover:border-silk disabled:opacity-50 disabled:hover:border-kelp cursor-pointer whitespace-nowrap; }
+.ww-button { @apply border border-rule px-3 py-1.5 bg-void hover:border-paper disabled:opacity-50 disabled:hover:border-rule cursor-pointer whitespace-nowrap; }
 .ww-button.-danger { @apply hover:border-hornet; }
 
-.ww-footer { @apply flex flex-col gap-1 text-sm text-foam border-t border-kelp pt-4; }
+.ww-footer { @apply flex flex-col gap-1 text-sm text-mute border-t border-rule pt-4; }

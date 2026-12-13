@@ -1,14 +1,15 @@
 <script setup>
 import { lureOptions } from '@/lib/options.js'
 
-defineProps({ fish: Object, caught: Boolean, dim: Boolean })
+// selected: the map tracker's chosen fish (game-style corner brackets); unused by the board page for now.
+defineProps({ fish: Object, caught: Boolean, dim: Boolean, selected: Boolean })
 defineEmits(['toggle'])
 
 const lureLabel = (value) => lureOptions.find((o) => o.value === value).label
 </script>
 
 <template>
-  <button type="button" class="fish-slot" :class="{ '-caught': caught, '-dim': dim }" :style="{ '--region': fish.color }" :aria-pressed="caught" @click="$emit('toggle')">
+  <button type="button" class="fish-slot" :class="{ '-caught': caught, '-dim': dim, '-selected': selected }" :style="{ '--region': fish.color }" :aria-pressed="caught" @click="$emit('toggle')">
     <template v-if="caught">
       <img v-if="fish.icon" class="fish-slot__icon" :src="fish.icon" alt="" />
       <span v-else class="fish-slot__icon -placeholder" aria-hidden="true">{{ fish.name[0] }}</span>
