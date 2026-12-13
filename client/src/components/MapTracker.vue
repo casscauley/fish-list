@@ -142,7 +142,7 @@ const tabs = [
     <aside ref="sidebar" class="map-tracker__sidebar" @mouseleave="hover = null">
       <div class="map-tracker__head">
         <h1 v-if="!embed" class="map-tracker__title">Fish List</h1>
-        <ProgressActions />
+        <ProgressActions :embed />
       </div>
       <nav class="map-tracker__tabs" role="tablist" aria-label="Mode">
         <button v-for="t in tabs" :key="t.mode" type="button" role="tab" class="map-tracker__tab" :class="{ '-active': mode === t.mode }" :aria-selected="mode === t.mode" :title="t.title" @click="mode = t.mode">
@@ -159,10 +159,6 @@ const tabs = [
           :aria-current="selectedId === f.id || undefined" @toggle="act(f)" @mousemove="boardHover(f, $event)" @mouseleave="hover = null" />
       </div>
 
-      <footer class="map-tracker__credits">
-        <p>Map, fish and text from Hollow Knight: Silksong, © Team Cherry. Fan-made and not affiliated with Team Cherry.</p>
-        <p v-if="!embed"><a href="https://github.com/casscauley/fish-list">Source on GitHub</a></p>
-      </footer>
     </aside>
 
     <div v-if="hover?.top !== undefined" class="map-tracker__popper" :style="{ top: `${hover.top}px` }">

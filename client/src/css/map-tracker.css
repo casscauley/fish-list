@@ -2,7 +2,7 @@
 .map-tracker { @apply relative flex h-dvh overflow-hidden; }
 
 .map-tracker__sidebar {
-  @apply flex flex-col gap-4 w-[18rem] shrink-0 overflow-y-auto border-r border-rule p-3 pr-2;
+  @apply flex flex-col gap-4 w-[22.5rem] shrink-0 overflow-y-auto border-r border-rule p-3 pr-2;
   scrollbar-gutter: stable;
   scrollbar-width: thin;
   scrollbar-color: rgb(255 255 255 / 0.3) transparent;
@@ -23,14 +23,15 @@
 .map-tracker__progress .progress-line__next { @apply text-sm; }
 
 .map-tracker__board { width: 100%; }
-.map-tracker__board .fish-slot__icon { @apply size-14; }
+/* Board icons are 25% larger than the narrow page's (the sidebar is 22.5rem rather than 18rem to fit them) */
+.map-tracker__board .fish-slot__icon { width: 4.375rem; height: 4.375rem; }
+.map-tracker__board .fish-slot__ring { width: 1.875rem; height: 1.875rem; border-width: 5px; }
 
-.map-tracker__credits { @apply mt-auto flex flex-col gap-1 border-t border-rule pt-3 text-xs text-mute; }
 
 /* Board hover: outside the sidebar against its right edge, at the pointer's height, over the map */
 .map-tracker__popper {
   @apply absolute z-20 flex flex-col gap-1 w-80 border border-paper/50 bg-void/95 p-3 text-sm text-mute pointer-events-none;
-  left: 18rem;
+  left: 22.5rem;
   transform: translateY(-50%);
 }
 .map-tracker__popper-name { @apply font-display text-lg text-paper tracking-wide; }

@@ -28,7 +28,7 @@ const regions = [...new Set(fish.map((f) => f.region))]
     <header class="ww-header">
       <div class="ww-header__row">
         <h1 v-if="!embed" class="ww-header__title">Fish List</h1>
-        <ProgressActions />
+        <ProgressActions :embed />
       </div>
       <p v-if="!embed" class="ww-header__lede">A fish tracker for Hollow Knight: Silksong's Sea of Sorrow, laid out like Scratch's board. Click a fish when you catch it; hover for where it bites.</p>
     </header>
