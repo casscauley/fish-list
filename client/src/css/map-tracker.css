@@ -55,13 +55,17 @@
 /* Stacking: the selected fish above the rest, dimmed fish underneath */
 .map-tracker__pin.-dim { @apply z-[1] opacity-20; }
 .map-tracker__pin.-selected { @apply z-[3]; }
-.map-tracker__pin::before, .map-tracker__pin::after { content: ""; @apply absolute size-2.5 border-paper opacity-0; }
-.map-tracker__pin::before { @apply -top-1 -left-1 border-t-2 border-l-2; }
-.map-tracker__pin::after { @apply -right-1 -bottom-1 border-r-2 border-b-2; }
-.map-tracker__pin:hover::before, .map-tracker__pin:hover::after,
-.map-tracker__pin.-selected::before, .map-tracker__pin.-selected::after { @apply opacity-100; }
+/* Selected (and hovered) fish get a white ring around what's drawn: the coloured circle (60% of the pin) until
+   caught, then the sprite (the whole pin). --ring-gap: how much larger the ring's radius is (0.2 = 20%). */
+.map-tracker__pin { --ring-gap: 0.2; --drawn: 0.6; }
+.map-tracker__pin.-caught { --drawn: 1; }
+.map-tracker__pin::before {
+  content: ""; @apply absolute rounded-full border-2 border-paper opacity-0 pointer-events-none;
+  inset: calc(var(--pin) * (1 - var(--drawn) * (1 + var(--ring-gap))) / 2);
+  box-shadow: 0 0 0 1px #000, inset 0 0 0 1px #000;
+}
+.map-tracker__pin:hover::before, .map-tracker__pin.-selected::before, .map-tracker__pin:focus-visible::before { @apply opacity-100; }
 .map-tracker__pin:focus-visible { outline: none; }
-.map-tracker__pin:focus-visible::before, .map-tracker__pin:focus-visible::after { @apply opacity-100; }
 
 .map-tracker__rooms .-caught { @apply line-through opacity-60; }
 
