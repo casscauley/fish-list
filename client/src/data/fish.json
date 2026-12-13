@@ -4,154 +4,242 @@
   "name": "Spindlefin",
   "region": "The Pillars",
   "spot": "The Pillars, and the shore of the Twin Isles",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Common ocean dweller. Swims close to coastlines in small schools, searching for food.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/spindlefin.png"
  },
  {
   "id": "slig",
   "name": "Slig",
   "region": "Pharloom Bay",
   "spot": "In the water next to the submarine",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Soft, tentacled creature that floats along ocean currents, feeding on detritus.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/slig.png"
  },
  {
   "id": "squibble",
   "name": "Squibble",
   "region": "Saltbreak Manor",
   "spot": "Saltbreak Manor, and the shore of Scourer's Fort",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Larval form of a Squib. A more effective swimmer than its parents, but cannot yet emerge from the water.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/squibble.png"
  },
  {
   "id": "flinnlin",
   "name": "Flinnlin",
   "region": "Saltbreak Manor",
   "spot": "Saltbreak Manor, or the open sea from the boat",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Flighty and fast bug that, upon reaching adulthood, can briefly fly above the water’s surface.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/flinnlin.png"
  },
  {
   "id": "sea-criggle",
   "name": "Sea Criggle",
   "region": "Pharloom Bay",
   "spot": "Pharloom Bay's waterfront, and Clambite Cove",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Crusty crawler that lives amongst large herds upon Pharloom Bay’s shallow reefs.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/sea-criggle.png"
  },
  {
   "id": "salt-urchin",
   "name": "Salt Urchin",
   "region": "Clambite Cove",
   "spot": "In the water outside the Salty Shell",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Common ocean creature. Filters salt from the water to fortify its shell.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/salt-urchin.png"
  },
  {
   "id": "cuegong",
   "name": "Cuegong",
   "region": "Saltbreak Manor",
   "spot": "Saltbreak Manor, and The Pillars",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Soft cylindrical creature that can suction nutrients through its dual mouths.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/cuegong.png"
  },
  {
   "id": "shell-hermit",
   "name": "Shell Hermit",
   "region": "Sharpshoal Reef",
   "spot": "Only from the middle section",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Soft crustacean inhabiting a discarded shell for defence. As it grows larger, it will seek out new shells.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/shell-hermit.png"
  },
  {
   "id": "pod-hermit",
   "name": "Pod Hermit",
   "region": "Sharpshoal Reef",
   "spot": "Only from the middle section",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Soft crustacean inhabiting a hollowed-out seagrass pod. The pod provides defence as well as nutrition.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/pod-hermit.png"
  },
  {
   "id": "cone-hermit",
   "name": "Cone Hermit",
   "region": "Sharpshoal Reef",
   "spot": "Only from the middle section",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Soft crustacean inhabiting a discarded cone-crust. The hard, sharp material can be used as a weapon.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/cone-hermit.png"
  },
  {
   "id": "red-grendis",
   "name": "Red Grendis",
   "region": "Clambite Cove",
   "spot": "Clambite Cove, and The Pillars",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Vibrant swimmer with a thick-plated mask and pointed claws. An effective hunter of smaller seabugs.",
+  "hint": "They swim the vast, dark sea.",
+  "color": "#56add6",
+  "icon": "fish/red-grendis.png"
  },
  {
   "id": "plasmified-squibble",
   "name": "Plasmified Squibble",
   "region": "Gamorga",
   "spot": "Any of its water",
-  "lure": "lifeblood"
+  "lure": "lifeblood",
+  "description": "Larval form of a Squib, overtaken by Plasmium. It glows faintly with liquid life.",
+  "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
+  "color": "#4377cd",
+  "icon": "fish/plasmified-squibble.png"
  },
  {
   "id": "watertokk",
   "name": "Watertokk",
   "region": "Gamorga",
   "spot": "Any of its water",
-  "lure": "lifeblood"
+  "lure": "lifeblood",
+  "description": "Small swimmer deformed and distended by a cursed substance.",
+  "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
+  "color": "#4377cd",
+  "icon": "fish/watertokk.png"
  },
  {
   "id": "plasmella",
   "name": "Plasmella",
   "region": "Gamorga",
   "spot": "Any of its water",
-  "lure": "lifeblood"
+  "lure": "lifeblood",
+  "description": "Gelatinous ocean drifter overtaken by a mysterious substance. Its innards pulse with glowing light.",
+  "hint": "Around the island wreathed in storm.\nTheir shell has been overtaken by a foreign substance.",
+  "color": "#4377cd",
+  "icon": "fish/plasmella.png"
  },
  {
   "id": "sorsha",
   "name": "Sorsha",
   "region": "Drowned Depths",
   "spot": "The upper pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Mysterious ocean creature, often found dancing in large schools.",
+  "hint": "In wet caves choked with salt and kelp.",
+  "color": "#54c3b5",
+  "icon": "fish/sorsha.png"
  },
  {
   "id": "lydra",
   "name": "Lydra",
   "region": "Drowned Depths",
   "spot": "The upper pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Nimble parasitic bug armed with needle-sharp fangs.",
+  "hint": "In wet caves choked with salt and kelp.",
+  "color": "#54c3b5",
+  "icon": "fish/lydra.png"
  },
  {
   "id": "laoma",
   "name": "Laoma",
   "region": "Drowned Depths",
   "spot": "The upper pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Frilled gelatinous dweller of the Undersea’s deeper caves. Survives only in the dampest environments.",
+  "hint": "In wet caves choked with salt and kelp.",
+  "color": "#54c3b5",
+  "icon": "fish/laoma.png"
  },
  {
   "id": "sea-gel",
   "name": "Sea Gel",
   "region": "Drowned Depths",
   "spot": "The upper pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Simple gelatinous creature of the Undersea’s deeper, greener caverns.",
+  "hint": "In wet caves choked with salt and kelp.",
+  "color": "#54c3b5",
+  "icon": "fish/sea-gel.png"
  },
  {
   "id": "plasmified-gel",
   "name": "Plasmified Gel",
   "region": "Drowned Depths",
   "spot": "Any of its water",
-  "lure": "lifeblood"
+  "lure": "lifeblood",
+  "description": "Gelatinous creature imbued with a foreign substance. If harmed, it will quickly regenerate to full form.",
+  "hint": "In wet caves choked with salt and kelp.\nTheir shell has been overtaken by a foreign substance.",
+  "color": "#54c3b5",
+  "icon": "fish/plasmified-gel.png"
  },
  {
   "id": "plasmamor",
   "name": "Plasmamor",
   "region": "Drowned Depths",
   "spot": "Any of its water",
-  "lure": "lifeblood"
+  "lure": "lifeblood",
+  "description": "Deep-dwelling ocean creature overtaken by Plasmium. Bright orbs of the substance pulse along its length.",
+  "hint": "In wet caves choked with salt and kelp.\nTheir shell has been overtaken by a foreign substance.",
+  "color": "#54c3b5",
+  "icon": "fish/plasmamor.png"
  },
  {
   "id": "grand-sea-gel",
   "name": "Grand Sea Gel",
   "region": "Drowned Depths",
   "spot": "The deepest pool",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Simple gelatinous creature grown large after a long life of scavenging upon the deep ocean floor. It will live indefinitely if not eaten by predators.",
+  "hint": "They wait in the dark at the sea’s deepest depth.",
+  "color": "#46b7a9",
+  "icon": "fish/grand-sea-gel.png"
  },
  {
   "id": "ladys-veil",
-  "name": "Lady's Veil",
+  "name": "Lady’s Veil",
   "region": "Drowned Depths",
   "spot": "The deepest pool",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Deep-dwelling ocean creature. Admired for its pearls that pulse in many colours.",
+  "hint": "They wait in the dark at the sea’s deepest depth.",
+  "color": "#46b7a9",
+  "icon": "fish/ladys-veil.png"
  },
  {
   "id": "mosspuggle",
@@ -159,7 +247,11 @@
   "region": "Moss Grotto",
   "spot": "Moss Grotto",
   "lure": "linecaster",
-  "note": "One guide also lists the Wormways."
+  "note": "One guide also lists the Wormways.",
+  "description": "Aquatic herbivore that lives its whole life in algae-filled lakes. A relative of the mossy bugs that live above the water.",
+  "hint": "In vibrant moss, far from these waters.",
+  "color": "#cdfca5",
+  "icon": "fish/mosspuggle.png"
  },
  {
   "id": "pendralin",
@@ -167,7 +259,11 @@
   "region": "Moss Grotto",
   "spot": "Moss Grotto",
   "lure": "linecaster",
-  "note": "One guide also lists Weavenest Atla."
+  "note": "One guide also lists Weavenest Atla.",
+  "description": "Larval form of a Pendra that hunts smaller creatures beneath the water before it is large enough to emerge.",
+  "hint": "In vibrant moss, far from these waters.",
+  "color": "#cdfca5",
+  "icon": "fish/pendralin.png"
  },
  {
   "id": "chask",
@@ -175,133 +271,209 @@
   "region": "The Marrow",
   "spot": "The lava pools",
   "lure": "lava",
-  "note": "One guide lists Moss Grotto instead."
+  "note": "One guide lists Moss Grotto instead.",
+  "description": "Bone-plated bug found slowly wriggling through Pharloom’s lowlands. Supposedly descended from ancient gargantuans.",
+  "hint": "Beneath the bone, in lava lakes.",
+  "color": "#b9b9b9",
+  "icon": "fish/chask.png"
  },
  {
   "id": "marrowmunda",
   "name": "Marrowmunda",
   "region": "The Marrow",
   "spot": "The lava pools at the bottom",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Basic boney bug that drifts within lava flows.",
+  "hint": "Beneath the bone, in lava lakes.",
+  "color": "#b9b9b9",
+  "icon": "fish/marrowmunda.png"
  },
  {
   "id": "borne",
   "name": "Borne",
   "region": "The Marrow",
   "spot": "The lava pools at the bottom",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Hardy bug that spends most of its life buried in rock, occasionally venturing out to hunt or breed.",
+  "hint": "Beneath the bone, in lava lakes.",
+  "color": "#b9b9b9",
+  "icon": "fish/borne.png"
  },
  {
   "id": "chuttle",
   "name": "Chuttle",
   "region": "The Marrow",
   "spot": "The Marrow's lava pools, and Deep Docks",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Mineral-eating bug found in magma pools.",
+  "hint": "Beneath the bone, in lava lakes.",
+  "color": "#b9b9b9",
+  "icon": "fish/chuttle.png"
  },
  {
   "id": "gem-chuttle",
   "name": "Gem Chuttle",
   "region": "Deep Docks",
   "spot": "Beyond the simple gate",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Hard-shelled magma dweller that hunts for and feeds on glittering stones.",
+  "hint": "Near steel structures, built to mine blazing stone.",
+  "color": "#d49149",
+  "icon": "fish/gem-chuttle.png"
  },
  {
   "id": "lavaslig",
   "name": "Lavaslig",
   "region": "Deep Docks",
   "spot": "The lava pools",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Infant form of a Lavalug. Scavenges for food around the shores of magma pools.",
+  "hint": "Near steel structures, built to mine blazing stone.",
+  "color": "#d49149",
+  "icon": "fish/lavaslig.png"
  },
  {
   "id": "skurklin",
   "name": "Skurklin",
   "region": "Far Fields",
   "spot": "The lava pools",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Round, hard-plated creature that nestles in the kingdom’s super-heated depths.",
+  "hint": "Across cindered fields at Pharloom’s base.",
+  "color": "#9dab57",
+  "icon": "fish/skurklin.png"
  },
  {
   "id": "salornia",
   "name": "Salornia",
   "region": "Far Fields",
   "spot": "The cave where you race Sprintmaster Swift",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Nimble aquatic bug. Prized as a delicacy and for the supposed medicinal qualities of its long fins.",
+  "hint": "Through sparkling waters in the bones of an ancient beast.",
+  "color": "#9dab57",
+  "icon": "fish/salornia.png"
  },
  {
   "id": "greyleaf",
   "name": "Greyleaf",
   "region": "Greymoor",
   "spot": "The pool near the Bellway",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Camouflaged bug that hides itself from predators amongst fallen leaves.",
+  "hint": "Upon the moors, in still, dark pools.",
+  "color": "#aeebe7",
+  "icon": "fish/greyleaf.png"
  },
  {
   "id": "raggle",
   "name": "Raggle",
   "region": "Greymoor",
   "spot": "The pool near the Bellway",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Simple lake-dwelling bug that disguises itself as discarded rag.",
+  "hint": "Upon the moors, in still, dark pools.",
+  "color": "#aeebe7",
+  "icon": "fish/raggle.png"
  },
  {
   "id": "squarb",
   "name": "Squarb",
   "region": "Greymoor",
   "spot": "Only at the crow lake, not the Bellway pool",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Bulky, voracious predator found in Pharloom’s midlands. Emits a haunting cry when outside of water.",
+  "hint": "Upon the moors, in still, dark pools.",
+  "color": "#aeebe7",
+  "icon": "fish/squarb.png"
  },
  {
   "id": "ooglig",
   "name": "Ooglig",
   "region": "Wisp Thicket",
   "spot": "Only in the left pool",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Toxic-skinned hopping bug. Considered a harbinger of ill fortune.",
+  "hint": "Above the grey plains, in a grove grown thick.",
+  "color": "#68c07d",
+  "icon": "fish/ooglig.png"
  },
  {
   "id": "pondpollo",
   "name": "Pondpollo",
   "region": "Shellwood",
   "spot": "Any of its water",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Larval form of a Pond Skipper. Relies on its parents for food.",
+  "hint": "It hides within the tangled wood.",
+  "color": "#d6e082",
+  "icon": "fish/pondpollo.png"
  },
  {
   "id": "splinterswim",
   "name": "Splinterswim",
   "region": "Shellwood",
   "spot": "Any of its water",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Brittle lake-dweller that has adapted to disguise itself as a fallen twig.",
+  "hint": "It hides within the tangled wood.",
+  "color": "#d6e082",
+  "icon": "fish/splinterswim.png"
  },
  {
   "id": "mandara",
   "name": "Mandara",
   "region": "Shellwood",
   "spot": "Any of its water",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Graceful lake-dwelling bug that darts quickly through the waters using its wide fins.",
+  "hint": "It hides within the tangled wood.",
+  "color": "#d6e082",
+  "icon": "fish/mandara.png"
  },
  {
   "id": "servitor-lis",
   "name": "Servitor Lis",
   "region": "Weavenest Atla",
   "spot": "The pools by the Weaver shrine",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Aquatic servant of the Weavers, tasked with searching and purifying natural sources of water.",
+  "hint": "Beside the moss, in a shrine of spiders.",
+  "color": "#99a1d9",
+  "icon": "fish/servitor-lis.png"
  },
  {
   "id": "gildspindle",
   "name": "Gildspindle",
   "region": "High Halls",
   "spot": "The waters of the upper tower",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Domesticated descendant of an ocean-dwelling bug, bred for its gilded scales.",
+  "hint": "Atop the grand citadel, in waters flowing fast.",
+  "color": "#fbdf67",
+  "icon": "fish/gildspindle.png"
  },
  {
   "id": "engel",
   "name": "Engel",
   "region": "High Halls",
   "spot": "The waters of the upper tower",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Fine-winged swimmer with a gleaming coat. Its beauty is prized by bugs of refinement.",
+  "hint": "Atop the grand citadel, in waters flowing fast.",
+  "color": "#fbdf67",
+  "icon": "fish/engel.png"
  },
  {
   "id": "smelg",
   "name": "Smelg",
   "region": "The Underworks",
   "spot": "In the Cauldron",
-  "lure": "lava"
+  "lure": "lava",
+  "description": "Magma-dwelling crustacean. Leeches metals from its surroundings to fortify its shell.",
+  "hint": "In smelting pools buried below the gilded capital.",
+  "color": "#d4d4d4",
+  "icon": "fish/smelg.png"
  },
  {
   "id": "shardfin",
@@ -309,42 +481,66 @@
   "region": "The Underworks",
   "spot": "Far Fields' lava or the Underworks Cauldron",
   "lure": "lava",
-  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+  "note": "Spot unconfirmed: guides disagree or have not found it yet.",
+  "description": "Armoured aquatic creature. Born soft-skinned and vulnerable, it girds itself in the fallen shell parts of other beasts before venturing into the magma.",
+  "hint": "In smelting pools buried below the gilded capital.",
+  "color": "#d4d4d4",
+  "icon": "fish/shardfin.png"
  },
  {
   "id": "crust-urchin",
   "name": "Crust Urchin",
   "region": "The Slab",
   "spot": "The Slab",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Spine-coated crustbug. Roams and rolls along riverbeds until it finds a place to settle and grow its shell.",
+  "hint": "In the fortress prison, where crust meets stone.",
+  "color": "#e1ebfc",
+  "icon": "fish/crust-urchin.png"
  },
  {
   "id": "okara-kara",
   "name": "Okara-kara",
   "region": "Mount Fay",
   "spot": "The pools up top",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Crystal-shelled swimmer that flourishes in the kingdom’s coldest waters.",
+  "hint": "Search inside the frosted peak.",
+  "color": "#89b5fc",
+  "icon": "fish/okara-kara.png"
  },
  {
   "id": "mneminite",
   "name": "Mneminite",
   "region": "Mount Fay",
   "spot": "The pools up top",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Crystalline lifeform found growing from the stone in cold waters.",
+  "hint": "Search inside the frosted peak.",
+  "color": "#89b5fc",
+  "icon": "fish/mneminite.png"
  },
  {
   "id": "mnemonodite",
   "name": "Mnemonodite",
   "region": "Mount Fay",
   "spot": "The pools up top",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Large crystalline lifeform found growing from the stone in cold waters. What it feeds on is unknown.",
+  "hint": "Search inside the frosted peak.",
+  "color": "#89b5fc",
+  "icon": "fish/mnemonodite.png"
  },
  {
   "id": "scutter",
   "name": "Scutter",
   "region": "Sinner's Road",
   "spot": "The lower pools, and Wisp Thicket",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Common scuttling bug found on the floors of lakes and ponds.",
+  "hint": "Cast beside the many cages.",
+  "color": "#e6ab90",
+  "icon": "fish/scutter.png"
  },
  {
   "id": "mucklip",
@@ -352,49 +548,77 @@
   "region": "Sinner's Road",
   "spot": "The lower pools",
   "lure": "linecaster",
-  "note": "One guide lists Bilewater instead."
+  "note": "One guide lists Bilewater instead.",
+  "description": "Descendant of an ocean-dwelling bug. It has developed a resemblance to Muckmaggots as a form of protection.",
+  "hint": "Cast beside the many cages.",
+  "color": "#e6ab90",
+  "icon": "fish/mucklip.png"
  },
  {
   "id": "squittle",
   "name": "Squittle",
   "region": "Bilewater",
   "spot": "The lower pools with maggots in them",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Larval form of a Swamp Squit. Most often found near the water’s surface due to its buoyancy.",
+  "hint": "In waters choked by maggots and muck.",
+  "color": "#dffc8a",
+  "icon": "fish/squittle.png"
  },
  {
   "id": "morg",
   "name": "Morg",
   "region": "Bilewater",
   "spot": "The lower pools, and Sinner's Road",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Scum-eating bottom feeder of fetid waters.",
+  "hint": "In waters choked by maggots and muck.",
+  "color": "#dffc8a",
+  "icon": "fish/morg.png"
  },
  {
   "id": "scradlug",
   "name": "Scradlug",
   "region": "Bilewater",
   "spot": "Only below the platforms the Slibberlugs jump from",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Younger form of a Slubberlug. Uses its newly-developed jaws to snap at anything it encounters.",
+  "hint": "In waters choked by maggots and muck.",
+  "color": "#dffc8a",
+  "icon": "fish/scradlug.png"
  },
  {
   "id": "golsac",
   "name": "Golsac",
   "region": "Bilewater",
   "spot": "In the water outside the Exhaust Organ",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Cumbersome aquatic creature, resplendent in a gilded shell.",
+  "hint": "In waters choked by maggots and muck.",
+  "color": "#dffc8a",
+  "icon": "fish/golsac.png"
  },
  {
   "id": "spit-squittle",
   "name": "Spit Squittle",
   "region": "Putrified Ducts",
   "spot": "Only in the lower pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Larval form of a Spit Squit, found in stagnant and swampy waters.",
+  "hint": "Within once flowing waters turned sick and stagnant.",
+  "color": "#7eadc5",
+  "icon": "fish/spit-squittle.png"
  },
  {
   "id": "gorrag",
   "name": "Gorrag",
   "region": "Putrified Ducts",
   "spot": "Only in the lower pools",
-  "lure": "linecaster"
+  "lure": "linecaster",
+  "description": "Sightless bug that detects prey with its sensitive whiskers.",
+  "hint": "Within once flowing waters turned sick and stagnant.",
+  "color": "#7eadc5",
+  "icon": "fish/gorrag.png"
  },
  {
   "id": "whitewing",
@@ -402,7 +626,11 @@
   "region": "Pale Lake",
   "spot": "Pale Lake; also caught in Sprintmaster Swift's cave",
   "lure": "linecaster",
-  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+  "note": "Spot unconfirmed: guides disagree or have not found it yet.",
+  "description": "Pale-winged aquatic bug that favours clean water.",
+  "hint": "Swimming shallow in the purest, palest waters.",
+  "color": "#a5ddf8",
+  "icon": "fish/whitewing.png"
  },
  {
   "id": "fleur",
@@ -410,7 +638,11 @@
   "region": "Pale Lake",
   "spot": "Pale Lake (one guide calls the spot Fleatopia)",
   "lure": "linecaster",
-  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+  "note": "Spot unconfirmed: guides disagree or have not found it yet.",
+  "description": "Lithe and graceful swimmer, found only in the purest of waters.",
+  "hint": "Swimming shallow in the purest, palest waters.",
+  "color": "#a5ddf8",
+  "icon": "fish/fleur.png"
  },
  {
   "id": "floonid",
@@ -418,7 +650,11 @@
   "region": "Pale Lake",
   "spot": "Pale Lake (one guide calls the spot Fleatopia)",
   "lure": "linecaster",
-  "note": "Spot unconfirmed: guides disagree or have not found it yet."
+  "note": "Spot unconfirmed: guides disagree or have not found it yet.",
+  "description": "Predatory bug that sucks the innards from smaller creatures until only their shell is left.",
+  "hint": "Swimming shallow in the purest, palest waters.",
+  "color": "#a5ddf8",
+  "icon": "fish/floonid.png"
  },
  {
   "id": "greenleaf",
@@ -426,6 +662,10 @@
   "region": "Verdania",
   "spot": "Verdania, or the green part of the Memorium",
   "lure": "linecaster",
-  "note": "Guides disagree: Verdania or the Memorium."
+  "note": "Guides disagree: Verdania or the Memorium.",
+  "description": "Pond-dwelling bug that resembles fallen leaves to avoid predators.",
+  "hint": "Once alive in green caves lost to time. Could it still exist?",
+  "color": "#7fe69f",
+  "icon": "fish/greenleaf.png"
  }
 ]

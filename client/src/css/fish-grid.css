@@ -12,7 +12,8 @@
 .fish-slot:hover::before, .fish-slot:hover::after,
 .fish-slot:focus-visible::before, .fish-slot:focus-visible::after { @apply opacity-100; }
 
-.fish-slot__ring { @apply size-6 rounded-full border-4; border-color: var(--region); }
+/* The game tints the ring with the region's hintColor but draws it darker; ~78% matches the screenshot samples. */
+.fish-slot__ring { @apply size-6 rounded-full border-4; border-color: color-mix(in srgb, var(--region) 78%, black); }
 .fish-slot__icon { @apply size-16 object-contain; }
 .fish-slot__icon.-placeholder { @apply size-14 grid place-items-center rounded-full border-2 border-silk font-display text-2xl text-silk; background: var(--region); text-shadow: 1px 0 #2a2a2a, -1px 0 #2a2a2a, 0 1px #2a2a2a, 0 -1px #2a2a2a, 0 1px 4px #2a2a2a; }
 
@@ -22,9 +23,10 @@
 .fish-slot:hover .fish-slot__tip, .fish-slot:focus-visible .fish-slot__tip { @apply flex; }
 .fish-slot__name { @apply font-display text-xl text-silk; }
 .fish-slot__region { @apply flex items-center gap-1.5 text-silk; }
-.fish-slot__region::before { content: ""; @apply size-2.5 rounded-full border-2; border-color: var(--region); }
+.fish-slot__region::before { content: ""; @apply size-2.5 rounded-full border-2; border-color: color-mix(in srgb, var(--region) 78%, black); }
 .fish-slot__lure.-lava { @apply text-lava; }
 .fish-slot__lure.-lifeblood { @apply text-lifeblood; }
+.fish-slot__lore { @apply whitespace-pre-line italic text-foam; }
 .fish-slot__note { @apply italic; }
 .fish-slot__state { @apply pt-1 text-xs text-foam/80; }
 

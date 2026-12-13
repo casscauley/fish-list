@@ -17,9 +17,9 @@ cd whitewing/client && npm install && npm run dev   # http://whitewing.localhost
 
 `vite.config.js` already binds to 0.0.0.0, so Crostini forwards it to Chrome.
 
-## Next: extract game assets
+## Game assets: done (2026-12-13, on xps2)
 
-The main remaining work is `docs/backlog/extract-game-assets.md`: fish sprites, journal descriptions, the real board order, and ring colors. It's meant to be done on the laptop, using DepotDownloader with a file filter as in shk, then UnityPy. Cass runs the Steam login (`!` prefix, for Steam Guard).
+Sprites, names, descriptions, pre-discovery hints, ring colors and board order now come from the game files (`tools/extract_fish.py`; see CLAUDE.md). The game's order matched the guide exactly. The remaining follow-up is `docs/backlog/fish-rooms.md`.
 
 ## What we know about the in-game board
 

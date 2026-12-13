@@ -14,4 +14,4 @@
 .fish-filters__regions > legend { @apply mb-1; }
 .fish-filters__region { @apply flex items-center gap-1.5 rounded border border-transparent px-2 py-0.5 text-sm text-foam cursor-pointer hover:text-silk; }
 .fish-filters__region.-active { @apply border-silk text-silk; }
-.fish-filters__swatch { @apply size-3 rounded-full border-[3px]; border-color: var(--region); }
+.fish-filters__swatch { @apply size-3 rounded-full border-[3px]; border-color: color-mix(in srgb, var(--region) 78%, black); }
