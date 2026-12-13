@@ -13,6 +13,7 @@ import base64
 import html
 import json
 import re
+import struct
 import subprocess
 import sys
 import warnings
@@ -128,6 +129,15 @@ def main(write):
             "groups": groups_by_ref.get(ptr["m_PathID"], []),
         })
 
+    scene_groups = scan_scenes() if (AA / "scenes_scenes_scenes").is_dir() else {}
+    for f in fish:
+        rooms = {}
+        for g in f["groups"]:
+            for scene, scene_group_names in scene_groups.items():
+                if g["group"] in scene_group_names:
+                    rooms[scene] = max(rooms.get(scene, 0), g["probability"])
+        f["rooms"] = dict(sorted(rooms.items()))
+
     out = ROOT / "lib/reelbugs.json"
     out.write_text(json.dumps(fish, indent=1, ensure_ascii=False))
     print(f"{len(fish)} fish -> {out.relative_to(ROOT)}")
@@ -145,6 +155,38 @@ def main(write):
 
     if write:
         write_outputs(fish, current)
+
+
+def scan_scenes():
+    """Return {scene: [group names]} for every water/lava body that sets a reelbug group.
+
+    Needs the scene bundles (tools/filelist-scenes.txt, ~3 GB). The scan takes minutes,
+    so the result is cached in lib/scene-groups.json; delete it after a game update.
+    """
+    cache = ROOT / "lib/scene-groups.json"
+    if cache.exists():
+        return json.loads(cache.read_text())
+    groups = {}
+    for o in UnityPy.load(str(AA / "dataassets_assets_assets/dataassets/reelbuggroups.bundle")).objects:
+        if o.type.name == "MonoBehaviour":
+            groups[o.path_id] = o.read_typetree()["m_Name"]
+    needles = [struct.pack("<q", p) for p in groups]
+    result = {}
+    for path in sorted((AA / "scenes_scenes_scenes").glob("*.bundle")):
+        for o in UnityPy.load(str(path)).objects:
+            if o.type.name != "MonoBehaviour":
+                continue
+            raw = o.get_raw_data()
+            if not any(n in raw for n in needles):  # cheap byte test before parsing
+                continue
+            d = o.read_typetree()
+            for key in ("reelbugGroup", "reelbugGroupPersistent"):
+                g = groups.get((d.get(key) or {}).get("m_PathID"))
+                if g:
+                    result.setdefault(path.stem, set()).add(g)
+    result = {k: sorted(v) for k, v in sorted(result.items())}
+    cache.write_text(json.dumps(result, indent=1))
+    return result
 
 
 def write_outputs(fish, current):

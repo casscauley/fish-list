@@ -1,7 +1,8 @@
-# Map fish to rooms from the scene files
+# Show fish rooms in the tracker
 
-The game has no per-fish location. Each fishing spot in a scene points at a **reelbug group** (102 of them, e.g. "Bay Kelp Deep", "Swamp Bilewater Pens"), and each group lists the fish it can yield with a probability. `tools/extract_fish.py` already records every fish's groups in `lib/reelbugs.json`.
+**Done:** `tools/extract_fish.py` scans the scene bundles (fetch `tools/filelist-scenes.txt`, ~3 GB) and adds `rooms` to each fish in `lib/reelbugs.json`: scene name → best catch chance. Every body of water or lava in a scene has a `reelbugGroup` (and sometimes a `reelbugGroupPersistent`). 159 scenes have one. The scan is cached in `lib/scene-groups.json`.
 
-To turn groups into rooms, fetch the scene bundles (`StreamingAssets/aa/StandaloneLinux64/scenes_scenes_scenes/*.bundle`; 662 files, about 3 GB in all, but only the areas with water are needed), find the fishing-spot MonoBehaviours, and record which group each one uses. That gives scene name → group → fish with odds. Scene names (e.g. `Bay_13`) would then need mapping to human names, which probably still means a guide or the map.
-
-Then `spot` could be checked against the game, and the tooltip could show odds per spot.
+**Left:**
+- Scene names are internal (`bay_cave_10`, `shadow_24`, `hang_02`). They need human names before the tracker can show them. Each scene's map zone could come from its scene manager, but room-level names would still come from guides or a map site.
+- Some results look odd and need checking in-game: the three hermits only appear in `bay_island_test`, `abyss_03` has the Lava group, and `bay_04` has swamp fish (Mucklip, Morg, Golsac).
+- Nine groups are in no scene, including Bay Generic, Pharloom Generic, Greymoor, Peak, Shellwood, Swamp and Verdania. They may be fallbacks set from code. Verdania's only placed group is Memorium Verdania (`arborium_09`).
