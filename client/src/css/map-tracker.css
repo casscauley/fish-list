@@ -1,0 +1,75 @@
+/* Desktop map tracker: a fixed sidebar with the board, the map filling the rest. No page scroll. */
+.map-tracker { @apply relative flex h-dvh overflow-hidden; }
+
+.map-tracker__sidebar {
+  @apply flex flex-col gap-4 w-[18rem] shrink-0 overflow-y-auto border-r border-rule p-3 pr-2;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.3) transparent;
+}
+.map-tracker__title { @apply font-display text-2xl leading-none tracking-wide; }
+
+.map-tracker__tabs { @apply flex border border-rule; }
+.map-tracker__tab { @apply relative flex flex-1 items-center justify-center h-9 text-mute cursor-pointer hover:text-paper; }
+.map-tracker__tab + .map-tracker__tab { @apply border-l border-rule; }
+.map-tracker__tab.-active { @apply bg-paper text-void; }
+.map-tracker__tab svg { @apply size-5 fill-none stroke-current; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.map-tracker__tab-dot { @apply absolute top-1.5 right-1.5 size-2 rounded-full bg-lava; }
+
+/* The progress line is drawn for the wide page; in the sidebar the reward names would collide, so only counts show */
+.map-tracker__progress .progress-line__count strong { @apply text-3xl; }
+.map-tracker__progress .progress-line__reward-name { @apply hidden; }
+.map-tracker__progress .progress-line__rewards { @apply h-6; }
+.map-tracker__progress .progress-line__next { @apply text-sm; }
+
+.map-tracker__board { width: 100%; }
+.map-tracker__board .fish-slot__icon { @apply size-14; }
+
+.map-tracker__credits { @apply mt-auto flex flex-col gap-1 border-t border-rule pt-3 text-xs text-mute; }
+
+/* Board hover: outside the sidebar against its right edge, at the pointer's height, over the map */
+.map-tracker__popper {
+  @apply absolute z-20 flex flex-col gap-1 w-80 border border-paper/50 bg-void/95 p-3 text-sm text-mute pointer-events-none;
+  left: 18rem;
+  transform: translateY(-50%);
+}
+.map-tracker__popper-name { @apply font-display text-lg text-paper tracking-wide; }
+.map-tracker__lore { @apply whitespace-pre-line italic; }
+.map-tracker__where { @apply text-paper; }
+.map-tracker__rooms { @apply flex flex-col text-xs; }
+.map-tracker__room-id { @apply text-mute/70; }
+.map-tracker__lure.-lava { @apply text-lava; }
+.map-tracker__lure.-lifeblood { @apply text-lifeblood; }
+.map-tracker__note { @apply italic; }
+.map-tracker__action { @apply pt-1 text-xs text-paper; }
+
+.map-tracker__map { @apply relative flex-1 overflow-hidden cursor-grab touch-none select-none; }
+.map-tracker__map:active { @apply cursor-grabbing; }
+.map-tracker__stage { @apply absolute top-0 left-0; }
+/* preflight's img max-width: 100% would collapse rooms to the zero-size stage */
+.map-tracker__room { @apply absolute block max-w-none; }
+
+/* Fish on the map: the board's look (ring until caught, then the fish) at each room's centre */
+.map-tracker__pin { @apply absolute z-[2] grid place-items-center -translate-x-1/2 -translate-y-1/2 cursor-pointer; width: var(--pin); height: var(--pin); transition: opacity 200ms; }
+.map-tracker__pin img { @apply size-full object-contain max-w-none; filter: drop-shadow(0 0 2px #000) drop-shadow(0 0 1px #000); }
+.map-tracker__pin-ring { @apply rounded-full bg-void/60; width: 60%; height: 60%; border: max(2px, calc(var(--pin) * 0.11)) solid color-mix(in srgb, var(--region) 78%, black); box-shadow: 0 0 0 1px #000; }
+/* Stacking: the selected fish above the rest, dimmed fish underneath */
+.map-tracker__pin.-dim { @apply z-[1] opacity-20; }
+.map-tracker__pin.-selected { @apply z-[3]; }
+.map-tracker__pin::before, .map-tracker__pin::after { content: ""; @apply absolute size-2.5 border-paper opacity-0; }
+.map-tracker__pin::before { @apply -top-1 -left-1 border-t-2 border-l-2; }
+.map-tracker__pin::after { @apply -right-1 -bottom-1 border-r-2 border-b-2; }
+.map-tracker__pin:hover::before, .map-tracker__pin:hover::after,
+.map-tracker__pin.-selected::before, .map-tracker__pin.-selected::after { @apply opacity-100; }
+.map-tracker__pin:focus-visible { outline: none; }
+.map-tracker__pin:focus-visible::before, .map-tracker__pin:focus-visible::after { @apply opacity-100; }
+
+.map-tracker__tooltip {
+  @apply absolute z-20 flex flex-col gap-0.5 max-w-xs border border-paper/50 bg-void/95 p-2 text-sm text-mute pointer-events-none;
+  transform: translate(-50%, calc(-100% - 1.25rem));
+}
+.map-tracker__notice { @apply absolute bottom-3 left-1/2 -translate-x-1/2 border border-rule bg-void/90 px-3 py-1.5 text-sm; }
+
+@media (prefers-reduced-motion: reduce) {
+  .map-tracker__pin { transition: none; }
+}

@@ -3,6 +3,7 @@
 @import "./fish-filters.css";
 @import "./fish-grid.css";
 @import "./progress-transfer.css";
+@import "./map-tracker.css";
 
 /* Palette: the game's menus, white on black with thin white rules and no filled panels. Color is kept for what
    carries meaning: fish rings (fish.color), the lava and lifeblood lures, and red for destructive buttons. */

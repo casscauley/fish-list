@@ -1,31 +1,30 @@
 <script setup>
-import { ref } from 'vue'
+import { onBeforeUnmount, ref } from 'vue'
 import fish from '@/data/fish.json'
 import { caught, toggle } from '@/lib/caught.js'
+import { filters, matches } from '@/lib/ui.js'
 import FishFilters from '@/components/FishFilters.vue'
 import FishSlot from '@/components/FishSlot.vue'
+import MapTracker from '@/components/MapTracker.vue'
 import ProgressLine from '@/components/ProgressLine.vue'
 import ProgressTransfer from '@/components/ProgressTransfer.vue'
 
 // ?embed drops the page header and credits for sites that frame the tracker inside their own article.
 const embed = new URLSearchParams(location.search).has('embed')
 
-const regions = [...new Set(fish.map((f) => f.region))]
-const filters = ref({ search: '', region: '', lure: '', status: 'all' })
+// Wide screens get the map tracker; narrow ones keep the board page until the mobile pass.
+const wideQuery = matchMedia('(min-width: 900px)')
+const wide = ref(wideQuery.matches)
+const onWide = (e) => (wide.value = e.matches)
+wideQuery.addEventListener('change', onWide)
+onBeforeUnmount(() => wideQuery.removeEventListener('change', onWide))
 
-// Filters dim slots rather than removing them: the grid mirrors Scratch's board, so every fish keeps its place.
-const matches = (f) => {
-  const { search, region, lure, status } = filters.value
-  const q = search.trim().toLowerCase()
-  return (!q || `${f.name} ${f.region} ${f.spot}`.toLowerCase().includes(q))
-    && (!region || f.region === region)
-    && (!lure || f.lure === lure)
-    && (status === 'all' || (status === 'caught') === caught.value.has(f.id))
-}
+const regions = [...new Set(fish.map((f) => f.region))]
 </script>
 
 <template>
-  <div class="ww-page" :class="{ '-embed': embed }">
+  <MapTracker v-if="wide" :embed />
+  <div v-else class="ww-page" :class="{ '-embed': embed }">
     <header v-if="!embed" class="ww-header">
       <h1 class="ww-header__title">Whitewing</h1>
       <p class="ww-header__lede">A fish tracker for Hollow Knight: Silksong's Sea of Sorrow, laid out like Scratch's board. Click a fish when you catch it; hover for where it bites.</p>
