@@ -1,0 +1,12 @@
+/* Save and trash icons beside the title, and the dialogs they open */
+.progress-actions { @apply flex gap-1; }
+.progress-actions__button { @apply grid place-items-center size-8 border border-transparent text-mute cursor-pointer hover:border-rule hover:text-paper; }
+.progress-actions__button.-danger { @apply hover:text-hornet; }
+.progress-actions__button svg { @apply size-5 fill-none stroke-current; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.progress-actions__backdrop { @apply fixed inset-0 z-50 grid place-items-center bg-void/70 p-4; }
+.progress-actions__dialog { @apply relative flex flex-col gap-4 w-full max-w-lg border border-paper/50 bg-void p-5; }
+.progress-actions__close { @apply absolute top-2 right-2 grid place-items-center size-8 text-mute cursor-pointer hover:text-paper; }
+.progress-actions__title { @apply font-display text-xl tracking-wide pr-8; }
+.progress-actions__text { @apply text-mute; }
+.progress-actions__row { @apply flex justify-end gap-2; }

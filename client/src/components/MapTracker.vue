@@ -9,7 +9,7 @@ import { mode } from '@/lib/ui.js'
 import { usePanZoom } from '@/lib/usePanZoom.js'
 import FishSlot from '@/components/FishSlot.vue'
 import ProgressLine from '@/components/ProgressLine.vue'
-import ProgressTransfer from '@/components/ProgressTransfer.vue'
+import ProgressActions from '@/components/ProgressActions.vue'
 
 defineProps({ embed: Boolean })
 
@@ -140,7 +140,10 @@ const tabs = [
 <template>
   <div class="map-tracker" :class="{ '-embed': embed }">
     <aside ref="sidebar" class="map-tracker__sidebar" @mouseleave="hover = null">
-      <h1 v-if="!embed" class="map-tracker__title">Whitewing</h1>
+      <div class="map-tracker__head">
+        <h1 v-if="!embed" class="map-tracker__title">Whitewing</h1>
+        <ProgressActions />
+      </div>
       <nav class="map-tracker__tabs" role="tablist" aria-label="Mode">
         <button v-for="t in tabs" :key="t.mode" type="button" role="tab" class="map-tracker__tab" :class="{ '-active': mode === t.mode }" :aria-selected="mode === t.mode" :title="t.title" @click="mode = t.mode">
           <svg v-if="t.mode === 'find'" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
@@ -155,8 +158,6 @@ const tabs = [
         <FishSlot v-for="f in fish" :key="f.id" :fish="f" :caught="caught.has(f.id)" :selected="selectedId === f.id" :tip="false"
           :aria-current="selectedId === f.id || undefined" @toggle="act(f)" @mousemove="boardHover(f, $event)" @mouseleave="hover = null" />
       </div>
-
-      <ProgressTransfer />
 
       <footer class="map-tracker__credits">
         <p>Map, fish and text from Hollow Knight: Silksong, © Team Cherry. Fan-made and not affiliated with Team Cherry.</p>

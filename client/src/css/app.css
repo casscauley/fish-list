@@ -4,6 +4,7 @@
 @import "./fish-grid.css";
 @import "./progress-transfer.css";
 @import "./map-tracker.css";
+@import "./progress-actions.css";
 
 /* Palette: the game's menus, white on black with thin white rules and no filled panels. Color is kept for what
    carries meaning: fish rings (fish.color), the lava and lifeblood lures, and red for destructive buttons. */
@@ -28,6 +29,7 @@ a { @apply underline decoration-rule underline-offset-2 hover:decoration-paper; 
 .ww-page.-embed { @apply py-4 gap-6; }
 
 .ww-header { @apply flex flex-col gap-2 max-w-[60ch]; }
+.ww-header__row { @apply flex items-center justify-between gap-4; }
 .ww-header__title { @apply font-display text-5xl leading-none; letter-spacing: 0.06em; }
 .ww-header__lede { @apply text-mute text-lg; }
 

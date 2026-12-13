@@ -7,7 +7,7 @@ import FishFilters from '@/components/FishFilters.vue'
 import FishSlot from '@/components/FishSlot.vue'
 import MapTracker from '@/components/MapTracker.vue'
 import ProgressLine from '@/components/ProgressLine.vue'
-import ProgressTransfer from '@/components/ProgressTransfer.vue'
+import ProgressActions from '@/components/ProgressActions.vue'
 
 // ?embed drops the page header and credits for sites that frame the tracker inside their own article.
 const embed = new URLSearchParams(location.search).has('embed')
@@ -25,9 +25,12 @@ const regions = [...new Set(fish.map((f) => f.region))]
 <template>
   <MapTracker v-if="wide" :embed />
   <div v-else class="ww-page" :class="{ '-embed': embed }">
-    <header v-if="!embed" class="ww-header">
-      <h1 class="ww-header__title">Whitewing</h1>
-      <p class="ww-header__lede">A fish tracker for Hollow Knight: Silksong's Sea of Sorrow, laid out like Scratch's board. Click a fish when you catch it; hover for where it bites.</p>
+    <header class="ww-header">
+      <div class="ww-header__row">
+        <h1 v-if="!embed" class="ww-header__title">Whitewing</h1>
+        <ProgressActions />
+      </div>
+      <p v-if="!embed" class="ww-header__lede">A fish tracker for Hollow Knight: Silksong's Sea of Sorrow, laid out like Scratch's board. Click a fish when you catch it; hover for where it bites.</p>
     </header>
 
     <ProgressLine :count="caught.size" :total="fish.length" />
@@ -38,7 +41,6 @@ const regions = [...new Set(fish.map((f) => f.region))]
       </main>
       <aside class="ww-layout__side">
         <FishFilters v-model="filters" :regions />
-        <ProgressTransfer />
       </aside>
     </div>
 
