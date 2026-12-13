@@ -2,19 +2,19 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import fish from '@/data/fish.json'
 import scenes from '@/data/scenes.json'
+import spots from '@/data/spots.json'
 import { caught, toggle } from '@/lib/caught.js'
 import { lureOptions } from '@/lib/options.js'
-import { filters, filtersActive, matches, mode } from '@/lib/ui.js'
+import { mode } from '@/lib/ui.js'
 import { usePanZoom } from '@/lib/usePanZoom.js'
-import FishFilters from '@/components/FishFilters.vue'
 import FishSlot from '@/components/FishSlot.vue'
 import ProgressLine from '@/components/ProgressLine.vue'
 import ProgressTransfer from '@/components/ProgressTransfer.vue'
 
 defineProps({ embed: Boolean })
 
-const regions = [...new Set(fish.map((f) => f.region))]
 const byId = Object.fromEntries(fish.map((f) => [f.id, f]))
+const boardOrder = Object.fromEntries(fish.map((f, i) => [f.id, i]))
 const lureLabel = (value) => lureOptions.find((o) => o.value === value).label
 
 // The map: one image per room (rendered in unrest-game-ui, copied by tools/sync-map.sh), stacked at their boxes
@@ -25,11 +25,12 @@ const rooms = computed(() => (manifest.value?.rooms ?? []).map(({ room, box }) =
 
 const selectedId = ref(null)
 const selected = computed(() => byId[selectedId.value] ?? null)
+const deselect = () => (selectedId.value = null)
 
 const el = ref()
 const { view, fit, showBox } = usePanZoom(el, () => manifest.value?.size, {
   // A click (not a drag) on empty map clears the selection
-  onClick: () => (selectedId.value = null),
+  onClick: deselect,
 })
 watch(manifest, () => nextTick(fit))
 
@@ -43,30 +44,51 @@ const roomStyles = computed(() => {
     return { left: `${l}px`, top: `${t}px`, width: `${snap(x1 * s) - l}px`, height: `${snap(y1 * s) - t}px` }
   })
 })
+const toScreen = (x, y) => [stage.value.x + x * view.scale, stage.value.y + y * view.scale]
 
-// Fish icons: one per (fish, room) at the room's centre. Fish sharing a room sit in a small grid around it, in
-// board order. Icons shrink when zoomed out (12 to 28 screen px) so neighbouring rooms' clusters stay apart.
-const pinSize = computed(() => Math.round(Math.max(12, Math.min(28, 40 * view.scale))))
-const pins = (() => {
+// Fish sit on the water they're caught in: spots.json has one entry per fishing water body (its surface in map
+// px, from the game's scenes). Zoomed in, a spot's fish stand in a row on its surface (two at most). Zoomed
+// out, each room collapses to one marker counting the fish still to catch there; a selected fish always shows.
+const ZOOMED_IN = 0.45
+const zoomedIn = computed(() => view.scale >= ZOOMED_IN)
+const pinSize = computed(() => Math.round(Math.max(14, Math.min(28, 44 * view.scale))))
+const spotFish = spots.map((s) => Object.keys(s.fish).sort((a, b) => boardOrder[a] - boardOrder[b]).map((id) => byId[id]))
+
+const pins = computed(() => {
+  const size = pinSize.value, step = size + 2
   const out = []
-  for (const [room, { box }] of Object.entries(scenes)) {
-    if (!box) continue
-    const here = fish.filter((f) => f.rooms?.[room])
-    const cols = Math.ceil(Math.sqrt(here.length))
-    const rows = Math.ceil(here.length / cols)
+  spots.forEach((s, si) => {
+    const here = spotFish[si].filter((f) => zoomedIn.value || f === selected.value)
+    if (!here.length) return
+    const [cx, cy] = toScreen(s.x, s.y)
+    // As many as fit on the water, but never more than two rows: a narrow pool's row runs past its edges sideways
+    // rather than stacking up into the empty space above the room
+    const fits = Math.floor((s.w * view.scale) / step) || 1
+    const perRow = Math.min(here.length, Math.max(fits, Math.ceil(here.length / 2)))
     here.forEach((f, i) => {
-      const [c, r] = [i % cols, Math.floor(i / cols)]
-      out.push({ key: `${room}:${f.id}`, fish: f, room, chance: f.rooms[room],
-        x: (box[0] + box[2]) / 2, y: (box[1] + box[3]) / 2, dx: c - (cols - 1) / 2, dy: r - (rows - 1) / 2 })
+      const col = i % perRow, row = Math.floor(i / perRow)
+      const rowLen = Math.min(perRow, here.length - row * perRow)
+      out.push({ key: `${si}:${f.id}`, fish: f, spot: s, chance: s.fish[f.id],
+        left: cx + (col - (rowLen - 1) / 2) * step, top: cy - size / 2 - 1 - row * step })
     })
-  }
+  })
   return out
+})
+
+// Zoomed out: one marker per room, at its busiest spot (spots sit on the room's drawing, unlike a box centre)
+const roomMarkers = (() => {
+  const best = {}
+  spots.forEach((s, si) => {
+    const n = spotFish[si].length
+    if (!best[s.room] || n > best[s.room].n) best[s.room] = { spot: s, n }
+  })
+  return Object.entries(best).map(([room, { spot }]) => ({
+    room, spot, fish: fish.filter((f) => f.rooms?.[room]),
+  }))
 })()
-const pinStyle = (p) => {
-  const step = pinSize.value + 2
-  return { left: `${stage.value.x + p.x * view.scale + p.dx * step}px`, top: `${stage.value.y + p.y * view.scale + p.dy * step}px` }
-}
-const pinDim = (p) => !matches(p.fish) || (selected.value && p.fish !== selected.value)
+const markerLeft = (m) => m.fish.filter((f) => !caught.value.has(f.id)).length
+const markerStyle = (m) => { const [x, y] = toScreen(m.spot.x, m.spot.y); return { left: `${x}px`, top: `${y}px` } }
+const zoomToRoom = (room) => showBox(scenes[room].box, { zoom: 4, pad: 120 })
 
 // What a click does in the current mode (shared by the board and the map icons)
 const act = (f) => {
@@ -85,11 +107,11 @@ const actionHint = (f) => {
   return selectedId.value === f.id ? `Click again to ${verb}.` : 'Click to show on the map.'
 }
 
-// Selecting a fish brings its rooms into view (only if some are off-screen)
+// Selecting a fish brings its spots into view (only if some are off-screen)
 const boxOf = (f) => {
-  const boxes = Object.keys(f.rooms ?? {}).map((r) => scenes[r]?.box).filter(Boolean)
-  if (!boxes.length) return null
-  return [Math.min(...boxes.map((b) => b[0])), Math.min(...boxes.map((b) => b[1])), Math.max(...boxes.map((b) => b[2])), Math.max(...boxes.map((b) => b[3]))]
+  const pts = spots.filter((s) => s.fish[f.id])
+  if (!pts.length) return null
+  return [Math.min(...pts.map((s) => s.x - s.w / 2)), Math.min(...pts.map((s) => s.y - 40)), Math.max(...pts.map((s) => s.x + s.w / 2)), Math.max(...pts.map((s) => s.y + 10))]
 }
 watch(selected, (f) => {
   const box = f && boxOf(f)
@@ -100,21 +122,19 @@ watch(selected, (f) => {
 const roomList = (f) => Object.entries(f.rooms ?? {}).map(([room, chance]) => ({ room, chance, zone: scenes[room]?.zone, onMap: !!scenes[room]?.box }))
 const pct = (c) => `${Math.round(c * 100)}%`
 
-// Hover details: from the board, a popper against the sidebar's right edge at the pointer's height; from a map
-// icon, a tooltip above the icon
+// Hover details: from the board, a popper against the sidebar's right edge at the pointer's height; from the
+// map, a tooltip above the icon or room marker
 const sidebar = ref()
 const hover = ref(null)
 const boardHover = (f, event) => (hover.value = { fish: f, top: event.clientY - sidebar.value.getBoundingClientRect().top })
-const pinHover = (p) => (hover.value = { fish: p.fish, room: p.room, chance: p.chance, pin: p })
 
-const onKey = (e) => { if (e.key === 'Escape') selectedId.value = null }
+const onKey = (e) => { if (e.key === 'Escape') deselect() }
 onMounted(() => addEventListener('keydown', onKey))
 onBeforeUnmount(() => removeEventListener('keydown', onKey))
 
 const tabs = [
   { mode: 'find', label: 'Find', title: 'Find: click a fish to see where it bites, click it again to mark it caught' },
   { mode: 'complete', label: 'Complete', title: 'Complete: one click marks a fish caught' },
-  { mode: 'filters', label: 'Filters', title: 'Filters and progress codes' },
 ]
 </script>
 
@@ -123,24 +143,21 @@ const tabs = [
     <aside ref="sidebar" class="map-tracker__sidebar" @mouseleave="hover = null">
       <h1 v-if="!embed" class="map-tracker__title">Whitewing</h1>
       <nav class="map-tracker__tabs" role="tablist" aria-label="Mode">
-        <button v-for="t in tabs" :key="t.mode" type="button" role="tab" class="map-tracker__tab" :class="{ '-active': mode === t.mode }" :aria-selected="mode === t.mode" :aria-label="t.label" :title="t.title" @click="mode = t.mode">
+        <button v-for="t in tabs" :key="t.mode" type="button" role="tab" class="map-tracker__tab" :class="{ '-active': mode === t.mode }" :aria-selected="mode === t.mode" :title="t.title" @click="mode = t.mode">
           <svg v-if="t.mode === 'find'" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
-          <svg v-else-if="t.mode === 'complete'" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" /></svg>
-          <svg v-else viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>
-          <span v-if="t.mode === 'filters' && filtersActive()" class="map-tracker__tab-dot" aria-label="filters on" />
+          <svg v-else viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" /></svg>
+          <span>{{ t.label }}</span>
         </button>
       </nav>
 
       <ProgressLine class="map-tracker__progress" :count="caught.size" :total="fish.length" />
 
-      <template v-if="mode === 'filters'">
-        <FishFilters v-model="filters" :regions />
-        <ProgressTransfer />
-      </template>
-      <div v-else class="fish-grid map-tracker__board" aria-label="Fish">
-        <FishSlot v-for="f in fish" :key="f.id" :fish="f" :caught="caught.has(f.id)" :dim="!matches(f)" :selected="selectedId === f.id" :tip="false"
+      <div class="fish-grid map-tracker__board" aria-label="Fish">
+        <FishSlot v-for="f in fish" :key="f.id" :fish="f" :caught="caught.has(f.id)" :selected="selectedId === f.id" :tip="false"
           :aria-current="selectedId === f.id || undefined" @toggle="act(f)" @mousemove="boardHover(f, $event)" @mouseleave="hover = null" />
       </div>
+
+      <ProgressTransfer />
 
       <footer class="map-tracker__credits">
         <p>Map, fish and text from Hollow Knight: Silksong, © Team Cherry. Fan-made and not affiliated with Team Cherry.</p>
@@ -148,7 +165,7 @@ const tabs = [
       </footer>
     </aside>
 
-    <div v-if="hover && !hover.pin" class="map-tracker__popper" :style="{ top: `${hover.top}px` }">
+    <div v-if="hover?.top !== undefined" class="map-tracker__popper" :style="{ top: `${hover.top}px` }">
       <h3 class="map-tracker__popper-name">{{ hover.fish.name }}</h3>
       <p class="map-tracker__lore">{{ caught.has(hover.fish.id) ? hover.fish.description : hover.fish.hint }}</p>
       <p class="map-tracker__where">Bites in {{ roomList(hover.fish).length }} {{ roomList(hover.fish).length === 1 ? 'room' : 'rooms' }}:</p>
@@ -165,17 +182,37 @@ const tabs = [
       <div class="map-tracker__stage" :style="{ transform: `translate(${stage.x}px, ${stage.y}px)` }">
         <img v-for="(r, i) in rooms" :key="r.room" :src="r.src" :style="roomStyles[i]" class="map-tracker__room" alt="" draggable="false" decoding="async" />
       </div>
-      <button v-for="p in pins" :key="p.key" type="button" class="map-tracker__pin" :class="{ '-caught': caught.has(p.fish.id), '-dim': pinDim(p), '-selected': selected === p.fish }"
-        :style="[pinStyle(p), { '--region': p.fish.color, '--pin': `${pinSize}px` }]" :aria-label="`${p.fish.name}, ${scenes[p.room].zone}`" @click="act(p.fish)" @mouseenter="pinHover(p)" @mouseleave="hover = null">
+
+      <template v-if="!zoomedIn && !selected">
+        <button v-for="m in roomMarkers" :key="m.room" type="button" class="map-tracker__marker" :class="{ '-done': !markerLeft(m) }" :style="markerStyle(m)"
+          :aria-label="`${scenes[m.room].zone}: ${markerLeft(m)} of ${m.fish.length} fish to catch`" @click="zoomToRoom(m.room)" @mouseenter="hover = { marker: m }" @mouseleave="hover = null">
+          {{ markerLeft(m) || '✓' }}
+        </button>
+      </template>
+
+      <button v-for="p in pins" :key="p.key" type="button" class="map-tracker__pin" :class="{ '-caught': caught.has(p.fish.id), '-dim': selected && p.fish !== selected, '-selected': selected === p.fish }"
+        :style="{ left: `${p.left}px`, top: `${p.top}px`, '--region': p.fish.color, '--pin': `${pinSize}px` }"
+        :aria-label="`${p.fish.name}, ${scenes[p.spot.room].zone}`" @click="act(p.fish)" @mouseenter="hover = { pin: p }" @mouseleave="hover = null">
         <img v-if="caught.has(p.fish.id)" :src="p.fish.icon" alt="" draggable="false" />
         <span v-else class="map-tracker__pin-ring" />
       </button>
-      <div v-if="hover?.pin" class="map-tracker__tooltip" :style="pinStyle(hover.pin)">
-        <h3 class="map-tracker__popper-name">{{ hover.fish.name }}</h3>
-        <p class="map-tracker__where">{{ scenes[hover.room].zone }} <span class="map-tracker__room-id">{{ hover.room }}</span>: {{ pct(hover.chance) }}</p>
-        <p class="map-tracker__action">{{ actionHint(hover.fish) }}</p>
+
+      <div v-if="hover?.pin" class="map-tracker__tooltip" :style="{ left: `${hover.pin.left}px`, top: `${hover.pin.top - pinSize / 2}px` }">
+        <h3 class="map-tracker__popper-name">{{ hover.pin.fish.name }}</h3>
+        <p class="map-tracker__where">{{ scenes[hover.pin.spot.room].zone }} <span class="map-tracker__room-id">{{ hover.pin.spot.room }}</span>: {{ pct(hover.pin.chance) }}</p>
+        <p v-if="hover.pin.spot.approx" class="map-tracker__note">Somewhere in this room; the exact water isn't known.</p>
+        <p class="map-tracker__action">{{ actionHint(hover.pin.fish) }}</p>
       </div>
+      <div v-else-if="hover?.marker" class="map-tracker__tooltip" :style="markerStyle(hover.marker)">
+        <h3 class="map-tracker__popper-name">{{ scenes[hover.marker.room].zone }}</h3>
+        <ul class="map-tracker__rooms">
+          <li v-for="f in hover.marker.fish" :key="f.id" :class="{ '-caught': caught.has(f.id) }">{{ f.name }} {{ pct(f.rooms[hover.marker.room]) }}</li>
+        </ul>
+        <p class="map-tracker__action">Click to zoom in.</p>
+      </div>
+
       <p v-if="selected && !boxOf(selected)" class="map-tracker__notice">{{ selected.name }} isn't in any room on the map.</p>
+      <button v-if="selected" type="button" class="ww-button map-tracker__deselect" @click="deselect">✕ Deselect {{ selected.name }}</button>
     </div>
   </div>
 </template>

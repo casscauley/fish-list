@@ -141,6 +141,8 @@ Do these by hand or with a throwaway playwright script at 1280px and 1920px wide
 
 ## Decisions (Cass, 2026-12-13)
 
+0. **Fish sit on their actual water** (later the same day): `spots.json` has one entry per fishing water body, converted from the scene into map px (the game maps each scene onto its map sprite's untrimmed frame). Zoomed out, each room is one marker counting the fish still to catch; zoomed in, a spot's fish stand on its surface. **Filters are gone from the map layout** (the map makes them redundant); the narrow board page keeps them. A "✕ Deselect" button sits at the map's bottom right.
+
 1. **Popper side:** anchored to the sidebar's right edge, opening over the map.
 2. **Map behaviour:** fish icons at room centers, and filters dim icons rather than rooms (see "Map behaviour").
 3. **Heading font:** Cinzel is fine. Matching the game's font isn't a priority.

@@ -10,11 +10,10 @@
 .map-tracker__title { @apply font-display text-2xl leading-none tracking-wide; }
 
 .map-tracker__tabs { @apply flex border border-rule; }
-.map-tracker__tab { @apply relative flex flex-1 items-center justify-center h-9 text-mute cursor-pointer hover:text-paper; }
+.map-tracker__tab { @apply relative flex flex-1 items-center justify-center gap-1.5 h-9 text-sm text-mute cursor-pointer hover:text-paper; }
 .map-tracker__tab + .map-tracker__tab { @apply border-l border-rule; }
 .map-tracker__tab.-active { @apply bg-paper text-void; }
 .map-tracker__tab svg { @apply size-5 fill-none stroke-current; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.map-tracker__tab-dot { @apply absolute top-1.5 right-1.5 size-2 rounded-full bg-lava; }
 
 /* The progress line is drawn for the wide page; in the sidebar the reward names would collide, so only counts show */
 .map-tracker__progress .progress-line__count strong { @apply text-3xl; }
@@ -63,6 +62,16 @@
 .map-tracker__pin.-selected::before, .map-tracker__pin.-selected::after { @apply opacity-100; }
 .map-tracker__pin:focus-visible { outline: none; }
 .map-tracker__pin:focus-visible::before, .map-tracker__pin:focus-visible::after { @apply opacity-100; }
+
+.map-tracker__rooms .-caught { @apply line-through opacity-60; }
+
+/* Zoomed out: one marker per room, counting the fish still to catch there */
+.map-tracker__marker {
+  @apply absolute z-[2] grid place-items-center min-w-5 h-5 px-1 -translate-x-1/2 -translate-y-1/2 rounded-full border border-paper bg-void text-xs leading-none text-paper cursor-pointer hover:bg-paper hover:text-void;
+}
+.map-tracker__marker.-done { @apply border-rule text-mute; }
+
+.map-tracker__deselect { @apply absolute right-3 bottom-3 z-20; }
 
 .map-tracker__tooltip {
   @apply absolute z-20 flex flex-col gap-0.5 max-w-xs border border-paper/50 bg-void/95 p-2 text-sm text-mute pointer-events-none;

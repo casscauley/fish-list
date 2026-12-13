@@ -9,8 +9,8 @@ const saved = (() => {
   try { return JSON.parse(localStorage.getItem(KEY)) ?? {} } catch { return {} }
 })()
 
-// find: 1st click selects, a click on the selected fish marks it. complete: one click marks. filters: the filter form.
-export const MODES = ['find', 'complete', 'filters']
+// find: 1st click selects, a click on the selected fish marks it. complete: one click marks.
+export const MODES = ['find', 'complete']
 export const mode = ref(MODES.includes(saved.mode) ? saved.mode : 'find')
 export const filters = ref({ ...DEFAULT_FILTERS, ...saved.filters })
 
