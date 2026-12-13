@@ -33,7 +33,7 @@ Goal: look like Silksong's own menus, which are white text on black with thin wh
 
 ## Phase 2: Fish → rooms data
 
-This is `docs/backlog/fish-rooms.md`, and it is **already in progress** (uncommitted `scan_scenes()` in `tools/extract_fish.py`, `tools/filelist-scenes.txt`; 662 scene bundles are in `lib/depot/`, and 159 scenes have a reelbug group). The remaining work for the map:
+This is `docs/backlog/fish-rooms.md`. **The scan is done** (commit `1978b9e`): `scan_scenes()` in `tools/extract_fish.py` writes each fish's rooms into `lib/reelbugs.json` (gitignored). The 662 scene bundles are in `lib/depot/`, and 159 scenes have a reelbug group. The remaining work for the map:
 
 - Write `rooms` into each fish in `fish.json`: `{ "<scene>": <best probability> }`. The scene name must match the map's room names from phase 3. Bundle stems are lowercase (`bay_13`), but map objects probably aren't (`Bay_13`), so normalise case when joining and store the **map's** spelling.
 - Some fishing scenes may not be rooms on the map (interiors, `tut_*`, `room_*`, `sprintmaster_*`). HK solved the same problem with `map_scenes.py` (interior → host room). Do the same here and have the script **fail on anything unmatched** so nothing drops silently.
